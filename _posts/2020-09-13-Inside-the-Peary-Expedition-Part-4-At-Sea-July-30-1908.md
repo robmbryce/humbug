@@ -4,11 +4,11 @@ category: General
 ---
 
 
-![Ross Marvin](<http://robmbryce.github.io/humbug/assets/Ross-Marvin2-163x300_8p6-.jpg> "Ross Marvin")
+![Ross Marvin](<https://robmbryce.github.io/humbug/assets/Ross-Marvin2-163x300_8p6-.jpg> "Ross Marvin")
 
 *Ross Marvin*
 
-![July 30 1](<http://robmbryce.github.io/humbug/assets/July-30-1-693x1024_8p6-.jpg> "July 30 1")![July 30 2](<http://robmbryce.github.io/humbug/assets/July-30-2-680x1024_8p6-.jpg> "July 30 2")![July 30 3](<http://robmbryce.github.io/humbug/assets/July-30-3-671x1024_8p6-.jpg> "July 30 3")
+![July 30 1](<https://robmbryce.github.io/humbug/assets/July-30-1-693x1024_8p6-.jpg> "July 30 1")![July 30 2](<https://robmbryce.github.io/humbug/assets/July-30-2-680x1024_8p6-.jpg> "July 30 2")![July 30 3](<https://robmbryce.github.io/humbug/assets/July-30-3-671x1024_8p6-.jpg> "July 30 3")
 
 7 – 30 1908  
 at sea off the Greenland Coast  

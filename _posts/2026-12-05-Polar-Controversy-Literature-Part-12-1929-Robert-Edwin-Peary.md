@@ -8,7 +8,7 @@ In 1929 a book was published in England by The Reverend J. Gordon Hayes, Vicar o
 
 It originated in a lecture given before the Manchester Geographical Society, which was expanded into a paper published in the Society’s journal. The paper stirred up considerable interest not only in England, but also in the United States and Canada, prompting The Reverend Hayes to expand his paper into a full-length book.
 
-![Hayes Peary](<http://robmbryce.github.io/humbug/assets/Hayes-Peary_f7OP.jpg> "Hayes Peary")
+![Hayes Peary](<https://robmbryce.github.io/humbug/assets/Hayes-Peary_f7OP.jpg> "Hayes Peary")
 
 Hayes started out to study how Peary’s record-setting pace, faster than all other sledgers, was achieved on his 1909 expedition. He carefully went over his statements in *The North Pole* and found that his pace from after he left his last literate witness was so far beyond any other explorer’s performance, it was simply impossible, especially for a 53-year old man with only the little toe left on each foot. In his text he showed how Peary not only lacked any proof of his claim of reaching the North Pole, beyond his bare word, but that there was precedence for Peary making false claims. In fact, he demonstrated that after every one of Peary’s previous expeditions, he made either false or exaggerated claims that were later either outright disproved, or that could not be supported by any evidence Peary ever provided. For instance, he spent a considerable number of pages on showing that his “Farthest North,” claimed in 1906, shared all the same impossible features as his claim to have discovered the North Pole in 1909 had, Peary’s speed increasing exponentially just after leaving his last literate witness behind.
 

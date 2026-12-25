@@ -4,7 +4,7 @@ category: General
 ---
 
 
-![Dr. John W. Goodsell](<http://robmbryce.github.io/humbug/assets/Dr.-John-W.-Goodsell-207x300_omLw.jpg> "Dr. John W. Goodsell")
+![Dr. John W. Goodsell](<https://robmbryce.github.io/humbug/assets/Dr.-John-W.-Goodsell-207x300_omLw.jpg> "Dr. John W. Goodsell")
 
 Dr. John W. Goodsell was the surgeon to Robert E. Peary’s 1908-09 expedition aimed at the North Pole. Unlike Peary’s previous expedition physicians, Goodsell participated in the field in Peary’s attempt to reach it, but in the end, like all the others but one, Peary fell out with him after the expedition returned. The differences between the men arose over Peary’s restrictions on Goodsell’s ability to lecture and publish his own account of the expedition based on his diary, even after Peary had released all other members of the expedition from their contractual obligations to wait until Peary’s own account was in print.
 
@@ -14,7 +14,7 @@ In 1981, the Mercer County Historical Society had published an edited version of
 
 One might ask, why Mercer County? Mercer County, Pennsylvania, lies east of Cleveland. Goodsell’s hometown was New Kensington, just east of greater Pittsburgh, but some distance south of Mercer County. The reason for it being the repository of many of Goodsell’s papers is because Dr. Goodsell lived out the last years of his life there, and his widow, who lived to 104, resided there in her old age. She eventually, in exchange for an “honorarium,” deposited what papers she had not previously donated elsewhere at the Mercer County Historical Society. As such, they do not represent a complete set of Goodsell’s personal papers, but they do contain many important items, including the original manuscript of “On Polar Trails,” and his original Peary expedition diary and the revisions he made of it, along with a considerable number of photographs taken by Goodsell on the expedition.
 
-![On Polar Trails](<http://robmbryce.github.io/humbug/assets/On-Polar-Trails-194x300_omLw.jpg> "On Polar Trails")
+![On Polar Trails](<https://robmbryce.github.io/humbug/assets/On-Polar-Trails-194x300_omLw.jpg> "On Polar Trails")
 
 To bring Goodsell’s manuscript to publication, the society hired Donald W. Whisenhunt, a college professor at Wayne State University in Nebraska, who had earlier examined it and pronounced its publication “impossible.” Would that Whisenhunt’s initial opinion had been taken as the final word, because the way he eventually found to do the impossible proved he was a most unfortunate choice. In his introduction Whisenhunt detailed his methods.
 

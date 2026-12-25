@@ -4,7 +4,7 @@ category: General
 ---
 
 
-*![Burns bill](<http://robmbryce.github.io/humbug/assets/Burns-bill1-824x1024_lewA.jpg> "Burns bill")*
+*![Burns bill](<https://robmbryce.github.io/humbug/assets/Burns-bill1-824x1024_lewA.jpg> "Burns bill")*
 
 *This is the fifth in a series examining significant unpublished documents associated with the Polar Controversy.*
 

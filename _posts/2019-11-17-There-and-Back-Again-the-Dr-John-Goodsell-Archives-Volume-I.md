@@ -4,7 +4,7 @@ category: General
 ---
 
 
-*![Goodsell Archive](<http://robmbryce.github.io/humbug/assets/Goodsell-Archive-247x300_omLw.jpg> "Goodsell Archive")*
+*![Goodsell Archive](<https://robmbryce.github.io/humbug/assets/Goodsell-Archive-247x300_omLw.jpg> "Goodsell Archive")*
 
 *This is the second of three posts covering* There and Back Again; The Dr. John Goodsell Archives *issued by the Mercer County Historical Society. For preliminary remarks, see the last published post.*
 

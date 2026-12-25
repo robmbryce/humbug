@@ -6,13 +6,13 @@ category: General
 
 *This is the third in an occasional series that will examine the published literature in book form relevant to the details of the Polar Controversy. These books will be discussed in the order they were published.*
 
-![Tenderfoot](<http://robmbryce.github.io/humbug/assets/Tenderfoot_62j0.jpg> "Tenderfoot")
+![Tenderfoot](<https://robmbryce.github.io/humbug/assets/Tenderfoot_62j0.jpg> "Tenderfoot")
 
 Peary always had a strict rule that no expedition member could write anything about his experiences until one year after his own official narrative had appeared. He apparently made an exception for George Borup. *The North Pole* was issued in September 1910, and Borup’s book was released in March 1911. Perhaps this was due to both being issued by the same publisher, Frederick A. Stokes, who may have seen advantages in “striking while the iron is hot” with Borup’s book before interest in the “discovery of the North Pole” faded. Or Peary may have felt that the character of Borup’s book would not be seen as a rival to his own.
 
 Borup was a recent graduate of Yale (1907), and his book is a reflection of that and being the youngest “assistant” Peary took with him in 1908. It is shot through with humorous asides, Hully Gees, Holy Smokes, Gee-Whizes and other college slang. However, it also has many interesting insights into Inuit culture and the individual personalities of the various Inuit that Peary and Cook lived and worked with, that Peary’s book almost totally lacked. Although some of these vignettes are the subject for Borup’s humorous asides, they also show a respect for Inuit resourcefulness and character, which give the book some lasting value. For instance, he described their habit of swapping wives: “The habit of changing wives does not break up the love of man and wife, which is sorter like German separable verbs.”
 
-![Floradora](<http://robmbryce.github.io/humbug/assets/Floradora-688x1024_62j0.jpg> "Floradora")
+![Floradora](<https://robmbryce.github.io/humbug/assets/Floradora-688x1024_62j0.jpg> "Floradora")
 
 **A page from Borup’s book. “Florodora” was a popular musical whose most memorable feature was a song and dance number performed by six gorgeous girls.**
 
@@ -28,6 +28,6 @@ Although there is little in Borup’s book that would directly cast doubt on Pea
 
 By the breezy narrative contained in *A Tenderfoot with Peary*, Borup became the darling of the expedition. He was given a job at the American Museum of Natural History, became the protege of Edmund Otis Hovey, the Museum’s geological curator and editor of its journal, *Natural History.* Hovey favored him over MacMillan, to lead an expedition partially sponsored by the Museum to visit and map Crocker Land, which Peary claimed to have discovered at a distance while standing on the heights of Axel Heiberg Island in 1906. Borup was even in the process of courting Peary’s teenage daughter in 1912 when he drowned in a boating accident on Long Island Sound, postponing the start of the Crocker Land Expedition until 1913.
 
-![Souvenier edition](<http://robmbryce.github.io/humbug/assets/Souvenier-edition_62j0.jpg> "Souvenier edition")
+![Souvenier edition](<https://robmbryce.github.io/humbug/assets/Souvenier-edition_62j0.jpg> "Souvenier edition")
 
 Borup’s book also exists in a “souvenir edition” prepared by Stokes for the 11th annual dinner of the American Bookseller’s Association held at the hotel Astor on May 11, 1911.

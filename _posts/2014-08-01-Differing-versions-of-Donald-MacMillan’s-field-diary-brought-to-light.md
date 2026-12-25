@@ -49,4 +49,4 @@ After receiving this material from Dr. Welky, I considered whether I should modi
 
 My thanks to Dr. Welky for bringing this important material to my attention.
 
-![Donald MacMillan](<http://robmbryce.github.io/humbug/assets/MacMillan2001_3nNc.jpg> "Donald MacMillan")
+![Donald MacMillan](<https://robmbryce.github.io/humbug/assets/MacMillan2001_3nNc.jpg> "Donald MacMillan")

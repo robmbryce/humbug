@@ -4,7 +4,7 @@ category: General
 ---
 
 
-![Cook book](<http://robmbryce.github.io/humbug/assets/Cook-book-764x1024_OKYx.jpg> "Cook book")
+![Cook book](<https://robmbryce.github.io/humbug/assets/Cook-book-764x1024_OKYx.jpg> "Cook book")
 
 Twenty-five years ago today, February 17, 1997, *Cook & Peary, the Polar Controversy, resolved*, was published.
 
