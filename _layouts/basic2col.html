@@ -1,0 +1,68 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+	{% if page.layout == "post" %}
+	<title>{{ page.title | escape }} | {{ site.blog_title }}</title>
+	{% else %}
+	<title>{{ site.blog_title }} : {{ page.title }}</title>
+	{% endif %}
+
+	{% comment %} site.baseurl is already an absolute URL here, so don't use the relative_url filter. {% endcomment %}
+	<link rel="stylesheet" type="text/css" media="screen" href="{{ site.baseurl }}/assets/basic2col.css" />
+</head>
+
+<body id="custom">
+
+<div id="navo">
+<!-- Begin NAV -->
+<a href="{{ site.baseurl }}/biography.html"><img name="nav0" src="{{ site.navurl }}/nav_1x1.gif" width="96" height="25" border="0" /></a>
+<a href="{{ site.baseurl }}/expeditions.html"><img name="nav1" src="{{ site.navurl }}/nav_1x2.gif" width="107" height="25" border="0" /></a>
+<a href="{{ site.baseurl }}/controversy.html"><img name="nav2" src="{{ site.navurl }}/nav_1x3.gif" width="156" height="25" border="0" /></a>
+<a href="{{ site.baseurl }}/oilafter.html"><img name="nav3" src="{{ site.navurl }}/nav_1x4.gif" width="100" height="25" border="0" /></a>
+<a href="{{ site.baseurl }}/cookstory.html"><img name="nav4" src="{{ site.navurl }}/nav_1x5.gif" width="116" height="25" border="0" /></a>
+<a href="{{ site.baseurl }}/artifacts.html"><img name="nav5" src="{{ site.navurl }}/nav_1x6.gif" width="86" height="25" border="0" /></a>
+<a href="{{ site.baseurl }}/news/"><img name="nav6" src="{{ site.navurl }}/nav_1x7.gif" width="64" height="25" border="0" /></a>
+</div>
+
+<div id="wrap">
+	<div id="top"></div>
+
+	<div id="accessnav">[ <a href="#content">Content</a> | <a href="#sidebar">View menu</a> ]</div>
+
+	<div id="header">
+		<h1><a accesskey="1" href="{{ site.baseurl }}/news/">
+		{{ site.blog_title }}</a></h1>
+		<p>{{ site.blog_tagline }}</p>
+	</div>
+
+	<div id="content">
+<!-- end header -->
+
+{{ content }}
+
+<!-- begin footer -->
+	</div>
+
+{% include blogroll.html %}
+
+<div id="foot">
+
+<ul>
+<li>Content &copy; <a accesskey="1" href="{{ site.baseurl }}/news/">
+	{{ site.blog_title }}</a> {{ site.time | date: '%Y' }}</li>
+	<li><a href="#top" accesskey="t">Top</a></li>
+</ul>
+
+<ul>
+<li><a href="http://kzkw.net/" title="Theme: Basic2Col by Kristin K. Wangen" rel="nofollow">Basic2Col</a></li>
+</ul>
+
+</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,348 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+
+<head>
+
+  <meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
+  <title>Frederick A. Cook: from Hero to Humbug</title>
+
+
+  <script language="javaScript"><!--
+newimage0 = new Image();
+newimage0.src = "nav/nav_1x1.gif";
+newimage1 = new Image();
+newimage1.src = "nav/nav_1x2.gif";
+newimage2 = new Image();
+newimage2.src = "nav/nav_1x3.gif";
+newimage3 = new Image();
+newimage3.src = "nav/nav_1x4.gif";
+newimage4 = new Image();
+newimage4.src = "nav/nav_1x5.gif";
+newimage5 = new Image();
+newimage5.src = "nav/nav_1x6.gif";
+newimage6 = new Image();
+newimage6.src = "nav/nav_1x7.gif";
+newimage7 = new Image();
+newimage7.src = "cstory/poledes.gif";
+newimage8 = new Image();
+newimage8.src = "cstory/icesit_sm.gif";
+newimage9 = new Image();
+newimage9.src = "cstory/fnotes_sm.gif";
+newimage10 = new Image();
+newimage10.src = "cstory/sunpole_sm.gif";
+// -->
+  </script>
+  <script language="JavaScript"><!--
+var messages = new Array(
+"\"At the Pole\"",
+"Cook's \"field notes\" for April 21, 1908",
+"From My Attainment of the Pole"
+);
+var flag = 0;
+var positions = new Array(2);
+var textnodes = new Array(2);
+function getpositions() {
+//table, tr, td, position to store
+myDocumentElements=document.getElementsByTagName("body");
+myBody=myDocumentElements.item(0);
+myTables=myBody.getElementsByTagName("table");
+myTRs=myTables.item(getpositions.arguments[0]).getElementsByTagName("tr");
+myTDs=myTRs.item(getpositions.arguments[1]).getElementsByTagName("td");
+myFonts = myTDs.item(getpositions.arguments[2]).getElementsByTagName("font");
+positions[getpositions.arguments[3]]= myFonts[0];
+}
+function changecaption() {
+//position, message, remove flag
+if(changecaption.arguments[2] == 1)
+{
+positions[changecaption.arguments[0]].removeChild(textnodes[changecaption.arguments[0]]);
+}
+textnodes[changecaption.arguments[0]]=document.createTextNode(messages[changecaption.arguments[1]]);
+positions[changecaption.arguments[0]].appendChild(textnodes[changecaption.arguments[0]]);
+}
+function loadinital()
+{
+getpositions(2,0,1,0);
+changecaption(0,0,0);
+getpositions(3,0,0,1);
+changecaption(1,2,0);
+}
+if (document.images) {
+image1 = new Image();
+image1.src = "cstory/icesit.gif";
+image2 = new Image();
+image2.src = "cstory/fnotes.gif";
+image3 = new Image();
+image3.src = "cstory/sunpole.gif";
+}
+function changeImages() {
+if (document.images) {
+for (var i=0; i<changeImages.arguments.length; i+=2) {
+document[changeImages.arguments[i]].src = eval(changeImages.arguments[i+1] + ".src");
+var largeview = changeImages.arguments[i];
+var image = changeImages.arguments[i + 1];
+var splitlargeview = largeview.split("largeview");
+var splitimage = image.split("image");
+if(splitlargeview[1] == "")
+{
+var tablenum = 1;
+var captionnumber = splitimage[1];
+captionnumber -= 1;
+tablenum -= 1;
+changecaption(tablenum,captionnumber,1);
+}
+else
+{
+var tablenum = splitlargeview[1];
+var captionnumber = splitimage[1];
+captionnumber -= 1;
+tablenum -= 1;
+changecaption(tablenum,captionnumber,1);
+}
+}
+}
+}
+// -->
+  </script>
+</head>
+
+
+<body onload="loadinital()">
+
+<table border="0" cellpadding="0" cellspacing="0" width="750">
+
+  <tbody>
+
+    <tr>
+
+      <td><!-- Begin NAV -->
+      <table border="0" cellpadding="0" cellspacing="0" height="25" width="725">
+
+        <tbody>
+
+          <tr>
+
+            <td rowspan="1" colspan="1" height="25" width="96"> <a href="biography.html"><img name="nav0" src="nav/nav_1x1.gif" border="0" height="25" width="96"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="107"> <a href="expeditions.html"><img name="nav1" src="nav/nav_1x2.gif" border="0" height="25" width="107"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="156"> <a href="controversy.html"><img name="nav2" src="nav/nav_1x3.gif" border="0" height="25" width="156"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="100"> <a href="cookstory.html"><img name="nav3" src="nav/nav_1x4.gif" border="0" height="25" width="100"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="116"> <a href="cookstory.html"><img name="nav4" src="nav/nav_1x5.gif" border="0" height="25" width="116"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="86"> <a href="artifacts.html"><img name="nav5" src="nav/nav_1x6.gif" border="0" height="25" width="86"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="64"> <a href="news/index.html"><img name="nav6" src="nav/nav_1x7.gif" border="0" height="25" width="64"></a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+<!-- End Nav --> <br>
+
+      <img src="cstory/poledes.gif"><br>
+
+      <table align="left" bgcolor="#e6e6e6" border="0" cellpadding="0" cellspacing="2" hspace="5">
+
+        <tbody>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image1')"><img src="cstory/icesit_sm.gif" border="0" height="60" width="60"></a></td>
+
+            <td rowspan="2" align="center" bgcolor="#fafafa"><img name="largeview" src="cstory/icesit.gif"><br>
+            <font size="1">&nbsp;</font>
+            </td>
+
+          </tr>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image2')"><img src="cstory/fnotes_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+As for conditions at the Pole itself, though not definitely known in
+1908,
+there was general agreement after the discoveries of Nansen aboard the
+drifting <i>Fram</i> in the mid-1890s that there was no
+land
+in the immediate vicinity of
+the Pole. Dr. Cook held this view himself. "The north pole is in the
+center
+of an imprisoned sea of ice," he wrote in 1904.&nbsp; In fact,
+nearly every
+observation contained in his narrative is firmly grounded in the
+scientific
+theory of his time, whether correct or incorrect.&nbsp; <br>
+
+&nbsp;&nbsp;&nbsp; At the Pole, Cook set the thickness of
+the ice at 16 feet,
+a very common measurement in the central polar basin cited in other
+narratives,
+including Nansen's. Cook correctly said the ice drifted southeast over
+the
+Pole, but this might have been deduced from the drift course of the <i>Fram</i>.&nbsp;&nbsp;
+      <br>
+
+&nbsp;&nbsp;&nbsp; About the only original scientific
+observation Cook published
+was to say that his magnetic compass pointed south toward the magnetic
+pole
+along the 97th&nbsp; meridian when he was at the North
+Pole.&nbsp; We now
+know from computer models that in 1908 the magnetic compass would have
+pointed
+along meridian 133 degrees 28.8 minutes west + or &ndash; 0.5
+degrees. This leads
+to the logical conclusion that Cook did not actually determine magnetic
+declinations.&nbsp;
+If he had done so, he would not have claimed that the compass pointed
+south
+along the 97th&nbsp; west meridian.&nbsp; Furthermore, there is
+no mention
+in his surviving notebooks that he did so, nor any observational record
+for
+magnetic declination among his papers.&nbsp; <a href="javascript:changeImages('largeview', 'image2')"><img src="camera.gif" border="0"></a><br>
+
+&nbsp;&nbsp;&nbsp; Cook also places the temperature at the
+Pole ten degrees
+higher than south of it, in line with a long-held but incorrect
+contemporary
+scientific theory that the temperature would rise as the Pole was
+approached
+because of the constancy of sunlight.<br>
+
+&nbsp;&nbsp;&nbsp; Contemporaneous scientific theory also
+led Cook to believe
+that each pole was depressed about 13 miles to compensate for a
+perceived
+equatorial bulge of 26 miles.&nbsp; Today, satellites have revealed
+that
+instead of a depression, the earth bulges slightly at the North
+Pole&mdash;62 feet
+higher than if the earth were a perfect sphere. Given the theories of
+his
+time, however, perhaps Cook's only obvious gaff came in his description
+of
+the movements of the sun at the Pole&mdash;a concept, like
+celestial navigation
+and geomagnetism that requires a grasp of mathematical
+concepts.&nbsp; Such
+concepts always gave Cook trouble.<br>
+
+&nbsp;&nbsp;&nbsp; Cook originally described his
+observations of the sun
+at the North Pole like this: &ldquo;In two days' observations it
+was determined
+that the sun circled the horizon always at the same elevation, from
+which
+resulted the only possible proof that the pole was actually
+reached.&rdquo;<br>
+
+      <table align="right" bgcolor="#e6e6e6" border="0" cellpadding="0" cellspacing="2" hspace="5">
+
+        <tbody>
+
+          <tr>
+
+            <td align="center" bgcolor="#fafafa" width="250"><img name="largeview2" src="cstory/sunpole.gif"><br>
+
+            </td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+&nbsp;&nbsp;&nbsp; Of course, the sun does not do this at
+all, but actually
+rises spirally, higher and higher, until June 21, then it begins to
+sink
+spirally until September 22, when it sets. On April 21 and 22 the sun
+would
+have appeared to rise, respectively, 20' 33 seconds and 20' 21 seconds
+daily,
+but Cook did not include this in his reports until the publication of
+his
+book in 1911.&nbsp; <a href="javascript:changeImages('largeview2', 'image3')"><img src="camera.gif" border="0"></a><br>
+
+&nbsp;&nbsp;&nbsp; Moreover, many of Cook&rsquo;s more
+commonplace scientific observations
+about the central Arctic Ocean have proved incorrect.&nbsp; Cook
+said it
+was &ldquo;a dead world of ice&rdquo; .&nbsp; This was the
+popular view at the time,
+but the arctic pack is not a &ldquo;sterile sea,&rdquo; nor has
+it been so reported by
+travelers toward the Pole since 1908.&nbsp; Polar bears have been
+seen above
+the 88th parallel. Since bears sit at the top of the Arctic's food
+pyramid,
+their presence implies a complete chain of life below them.<br>
+
+&nbsp;&nbsp;&nbsp; As early as 1914, the <i>Scottish
+Geographical Magazine</i> summed
+up all the observations of Cook's polar narrative and found in them
+nothing
+startlingly original:&nbsp; &ldquo;With a knowledge of Peary's
+Crocker Land, found
+in 1906, Peary's land ice near 86 degrees N., found the same year, and
+the
+experience in polar travel, which Dr. Cook certainly had, both in the
+Arctic
+and Antarctic, we submit that an imaginative man, taking into account
+probabilities,
+had an easy task in writing the story, and surely any man of even
+average
+education could write of the pole as &lsquo;an endless field of
+purple snows. No
+life. No land.&rsquo;<br>
+
+&nbsp;&nbsp;&nbsp; The more plausible hypothesis is that
+Cook never traveled as far north as
+the alleged Crocker Land, but turned back at or about the Big Lead and
+unwilling
+to admit defeat in the project which he asserts was his life's
+ambition,
+proceeded to write his story from the data previously outlined by
+Peary.&rdquo; </td>
+
+    </tr>
+
+    <tr>
+
+      <td>
+      <table border="0" width="100%">
+
+        <tbody>
+
+          <tr>
+
+            <td align="left"><a href="glacial.html">&laquo;-
+The Glacial Island</a></td>
+
+            <td align="right"><a href="wdrift.html">The
+westerly drift -&raquo; </a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+      </td>
+
+    </tr>
+
+  </tbody>
+</table>
+
+</body>
+
+</html>

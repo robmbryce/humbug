@@ -1,0 +1,538 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
+  <title>Frederick A. Cook: from Hero to Humbug</title>
+<script language=javaScript><!--
+newimage0 = new Image();
+newimage0.src = "nav/nav_1x1.gif";
+newimage1 = new Image();
+newimage1.src = "nav/nav_1x2.gif";
+newimage2 = new Image();
+newimage2.src = "nav/nav_1x3.gif";
+newimage3 = new Image();
+newimage3.src = "nav/nav_1x4.gif";
+newimage4 = new Image();
+newimage4.src = "nav/nav_1x5.gif";
+newimage5 = new Image();
+newimage5.src = "nav/nav_1x6.gif";
+newimage6 = new Image();
+newimage6.src = "nav/nav_1x7.gif";
+newimage7 = new Image();
+newimage7.src = "artifacts/ctour.gif";
+newimage8 = new Image();
+newimage8.src = "artifacts/tourmap_1x1.jpg
+newimage9 = new Image();
+newimage9.src = "artifacts/tourmap_1x2.jpg
+newimage10 = new Image();
+newimage10.src = "artifacts/tourmap_1x3.jpg
+newimage11 = new Image();
+newimage11.src = "artifacts/tourmap_1x4.jpg
+newimage12 = new Image();
+newimage12.src = "artifacts/tourmap_1x5.jpg
+newimage13 = new Image();
+newimage13.src = "artifacts/tourmap_1x6.jpg
+newimage14 = new Image();
+newimage14.src = "artifacts/tourmap_1x7.jpg
+newimage15 = new Image();
+newimage15.src = "artifacts/tourmap_2x1.jpg
+newimage16 = new Image();
+newimage16.src = "artifacts/tourmap_2x2.jpg
+newimage17 = new Image();
+newimage17.src = "artifacts/tourmap_2x3.jpg
+newimage18 = new Image();
+newimage18.src = "artifacts/tourmap_3x1.jpg
+newimage19 = new Image();
+newimage19.src = "artifacts/tourmap_3x2.jpg
+newimage20 = new Image();
+newimage20.src = "artifacts/tourmap_4x1.jpg
+newimage21 = new Image();
+newimage21.src = "artifacts/tourmap_4x2.jpg
+newimage22 = new Image();
+newimage22.src = "artifacts/tourmap_4x3.jpg
+newimage23 = new Image();
+newimage23.src = "artifacts/tourmap_4x4.jpg
+newimage24 = new Image();
+newimage24.src = "artifacts/tourmap_4x5.jpg
+newimage25 = new Image();
+newimage25.src = "artifacts/tourmap_5x1.jpg
+newimage26 = new Image();
+newimage26.src = "artifacts/tourmap_5x2.jpg
+newimage27 = new Image();
+newimage27.src = "artifacts/tourmap_5x3.jpg
+newimage28 = new Image();
+newimage28.src = "artifacts/tourmap_6x1.jpg
+newimage29 = new Image();
+newimage29.src = "artifacts/tourmap_6x2.jpg
+newimage30 = new Image();
+newimage30.src = "artifacts/tourmap_7x1.jpg
+newimage31 = new Image();
+newimage32.src = "artifacts/tourmap_7x2.jpg
+newimage33 = new Image();
+newimage33.src = "artifacts/tourmap_8x1.jpg
+newimage34 = new Image();
+newimage34.src = "artifacts/tourmap_9x1.jpg
+newimage35 = new Image();
+newimage35.src = "artifacts/tourmap_10x1.jpg
+newimage36 = new Image();
+newimage36.src = "artifacts/tourmap_11x1.jpg
+newimage37 = new Image();
+newimage37.src = "artifacts/tourmap_12x1.jpg
+newimage38 = new Image();
+newimage38.src = "artifacts/tourmap_13x1.jpg
+newimage39 = new Image();
+newimage39.src = "artifacts/tourmap_14x1.jpg
+newimage40 = new Image();
+newimage40.src = "artifacts/tourmap_15x1.jpg
+newimage41 = new Image();
+newimage41.src = "artifacts/tourmap_16x1.jpg
+newimage42 = new Image();
+newimage42.src = "artifacts/tourmap_16x2.jpg
+newimage43 = new Image();
+newimage43.src = "artifacts/tourmap_17x1.jpg
+newimage44 = new Image();
+newimage44.src = "artifacts/tourmap_17x2.jpg
+newimage45 = new Image();
+newimage45.src = "artifacts/tourmap_17x3.jpg
+newimage46 = new Image();
+newimage46.src = "artifacts/tourmap_17x4.jpg
+newimage47 = new Image();
+newimage47.src = "artifacts/tourmap_18x1.jpg
+newimage48 = new Image();
+newimage48.src = "artifacts/tourmap_18x2.jpg
+newimage49 = new Image();
+newimage49.src = "artifacts/tourmap_19x1.jpg
+// -->
+</script>
+
+<SCRIPT language="JavaScript"><!--
+
+	var messages = new Array(
+	"Sverdrup Pass",
+	"Sverdrup Pass Canyon",
+	"Ice-dammed lake",
+	"Eureka Sound",
+	"Flat Sound",
+	"Nansen Sound",
+	"Svartevoeg",
+	"Landslokk, looking toward Cape Hubbard",
+	"Pack ice",
+	"Ren Bay",
+	"Stable ice off Axel Heiberg Island NOT USED BUT NUMBER NESS",
+	"Hellgate",
+	"Cape Hardy (Cook's Cape Sparbo)",
+	"Cape Hardy marshlands",
+	"The view from the door of Cook's winter igloo",
+	"Ruins of Cook's winter igloo at Cape Hardy"
+	);
+	var flag = 0;
+
+	var positions = new Array(1);
+	var textnodes = new Array(1);
+
+    function getpositions() {
+	//table, tr, td, position to store
+        myDocumentElements=document.getElementsByTagName("body");
+        myBody=myDocumentElements.item(0);
+        myTables=myBody.getElementsByTagName("table");
+        myTRs=myTables.item(getpositions.arguments[0]).getElementsByTagName("tr");
+        myTDs=myTRs.item(getpositions.arguments[1]).getElementsByTagName("td");
+        myFonts = myTDs.item(getpositions.arguments[2]).getElementsByTagName("font");
+
+        positions[getpositions.arguments[3]]= myFonts[0];
+
+    }
+
+
+   	function changecaption() {
+	//position, message, remove flag
+
+        if(changecaption.arguments[2] == 1)
+        {
+	  		positions[changecaption.arguments[0]].removeChild(textnodes[changecaption.arguments[0]]);
+		}
+
+        textnodes[changecaption.arguments[0]]=document.createTextNode(messages[changecaption.arguments[1]]);
+		positions[changecaption.arguments[0]].appendChild(textnodes[changecaption.arguments[0]]);
+    }
+
+
+function loadinital()
+{
+
+	getpositions(4,0,0,0);
+	changecaption(0,0,0);
+
+}
+
+if (document.images) {
+  image1 = new Image();
+  image1.src = "artifacts/sverdruppass.jpg";
+  image2 = new Image();
+  image2.src = "artifacts/sverdruppass2.jpg";
+  image3 = new Image();
+  image3.src = "artifacts/icelake.jpg";
+  image4 = new Image();
+  image4.src = "artifacts/eurekasound.jpg";
+  image5 = new Image();
+  image5.src = "artifacts/flatsound.jpg";
+  image6 = new Image();
+  image6.src = "artifacts/nansensound.jpg";
+  image7 = new Image();
+  image7.src = "artifacts/svartevoegcrack.jpg";
+  image8 = new Image();
+  image8.src = "artifacts/landslokk.jpg";
+  image9 = new Image();
+  image9.src = "artifacts/seaice.jpg";
+  image10 = new Image();
+  image10.src = "artifacts/renbay.jpg";
+  //11 removed
+  image12 = new Image();
+  image12.src = "artifacts/hellgate.jpg";
+  image13 = new Image();
+  image13.src = "artifacts/capehardy.jpg";
+  image14 = new Image();
+  image14.src = "artifacts/marshlands.jpg";
+  image15 = new Image();
+  image15.src = "artifacts/iglooview.jpg";
+  image16 = new Image();
+  image16.src = "artifacts/winterigloo.jpg";
+
+
+}
+
+function changeImages() {
+  if (document.images) {
+    for (var i=0; i<changeImages.arguments.length; i+=2) {
+      document[changeImages.arguments[i]].src = eval(changeImages.arguments[i+1] + ".src");
+
+	  var largeview = changeImages.arguments[i];
+	  var image = changeImages.arguments[i + 1];
+
+	  var splitlargeview = largeview.split("largeview");
+	  var splitimage = image.split("image");
+
+	  if(splitlargeview[1] == "")
+	  {
+	  	var tablenum = 1;
+		var captionnumber = splitimage[1];
+		captionnumber -= 1;
+		tablenum -= 1;
+		changecaption(tablenum,captionnumber,1);
+
+	  }
+	  else
+	  {
+	  	var tablenum = splitlargeview[1];
+		var captionnumber = splitimage[1];
+		captionnumber -= 1;
+		tablenum -= 1;
+		changecaption(tablenum,captionnumber,1);
+	  }
+    }
+  }
+}
+
+
+
+// -->
+</SCRIPT>
+</head>
+<body onload="loadinital()">
+<table cellpadding="0" cellspacing="0" border="0" width="750">
+<tr>
+	<td>
+<!-- Begin NAV -->
+<TABLE BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="725" HEIGHT="25">
+
+<TR>
+<TD ROWSPAN="1" COLSPAN="1" WIDTH="96" HEIGHT="25">
+	<a href="biography.html"><IMG NAME="nav0" SRC="nav/nav_1x1.gif" WIDTH="96" HEIGHT="25" BORDER="0"></a></TD>
+<TD ROWSPAN="1" COLSPAN="1" WIDTH="107" HEIGHT="25">
+	<a href="expeditions.html"><IMG NAME="nav1" SRC="nav/nav_1x2.gif" WIDTH="107" HEIGHT="25" BORDER="0"></a></TD>
+<TD ROWSPAN="1" COLSPAN="1" WIDTH="156" HEIGHT="25">
+	<a href="controversy.html"><IMG NAME="nav2" SRC="nav/nav_1x3.gif" WIDTH="156" HEIGHT="25" BORDER="0"></a></TD>
+<TD ROWSPAN="1" COLSPAN="1" WIDTH="100" HEIGHT="25">
+	<a href="oilafter.html"><IMG NAME="nav3" SRC="nav/nav_1x4.gif" WIDTH="100" HEIGHT="25" BORDER="0"></a></TD>
+<TD ROWSPAN="1" COLSPAN="1" WIDTH="116" HEIGHT="25">
+	<a href="cookstory.html"><IMG NAME="nav4" SRC="nav/nav_1x5.gif" WIDTH="116" HEIGHT="25" BORDER="0"></a></TD>
+<TD ROWSPAN="1" COLSPAN="1" WIDTH="86" HEIGHT="25">
+	<a href="artifacts.html"><IMG NAME="nav5" SRC="nav/nav_1x6.gif" WIDTH="86" HEIGHT="25" BORDER="0"></a></TD>
+<TD ROWSPAN="1" COLSPAN="1" WIDTH="64" HEIGHT="25">
+	<a href="news/index.html"><IMG NAME="nav6" SRC="nav/nav_1x7.gif" WIDTH="64" HEIGHT="25" BORDER="0"></a></TD>
+</TR>
+
+</TABLE>
+<!-- End Nav -->
+<BR>
+<center><img src="artifacts/ctour.gif"></center>
+<BR>
+<table cellpadding="0" cellspacing="2" border="0" bgcolor="#E6E6E6" width="100%">
+  <tbody>
+    <tr>
+      <td bgcolor="#FFFFFF" valign="top" rowspan="2" colspan="1">
+Click on a dot to see a picture of the area:
+<!-- Begin Table -->
+<TABLE BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="373" HEIGHT="500">
+
+<TR>
+<TD ROWSPAN="1" COLSPAN="6" WIDTH="108" HEIGHT="100">
+	<IMG NAME="tourmap0" SRC="artifacts/tourmap_1x1.jpg" WIDTH="108" HEIGHT="100" BORDER="0"></TD>
+<TD ROWSPAN="1" COLSPAN="2" WIDTH="20" HEIGHT="100">
+	<IMG NAME="tourmap1" SRC="artifacts/tourmap_1x2.jpg" WIDTH="20" HEIGHT="100" BORDER="0"></TD>
+<TD ROWSPAN="3" COLSPAN="5" WIDTH="63" HEIGHT="136">
+	<IMG NAME="tourmap2" SRC="artifacts/tourmap_1x3.jpg" WIDTH="63" HEIGHT="136" BORDER="0"></TD>
+<TD ROWSPAN="11" COLSPAN="1" WIDTH="17" HEIGHT="211">
+	<IMG NAME="tourmap3" SRC="artifacts/tourmap_1x4.jpg" WIDTH="17" HEIGHT="211" BORDER="0"></TD>
+<TD ROWSPAN="10" COLSPAN="1" WIDTH="13" HEIGHT="209">
+	<IMG NAME="tourmap4" SRC="artifacts/tourmap_1x5.jpg" WIDTH="13" HEIGHT="209" BORDER="0"></TD>
+<TD ROWSPAN="9" COLSPAN="2" WIDTH="15" HEIGHT="207">
+	<IMG NAME="tourmap5" SRC="artifacts/tourmap_1x6.jpg" WIDTH="15" HEIGHT="207" BORDER="0"></TD>
+<TD ROWSPAN="16" COLSPAN="1" WIDTH="137" HEIGHT="346">
+	<IMG NAME="tourmap6" SRC="artifacts/tourmap_1x7.jpg" WIDTH="137" HEIGHT="346" BORDER="0"></TD>
+<TD WIDTH="1" HEIGHT="100">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="1" HEIGHT="100" BORDER="0"></TD>
+</TR>
+
+<TR>
+<TD ROWSPAN="1" COLSPAN="2" WIDTH="84" HEIGHT="22">
+	<IMG NAME="tourmap7" SRC="artifacts/tourmap_2x1.jpg" WIDTH="84" HEIGHT="22" BORDER="0"></TD>
+<TD ROWSPAN="1" COLSPAN="4" WIDTH="24" HEIGHT="22">
+	<A HREF="javascript:changeImages('largeview', 'image9')"><IMG NAME="tourmap8" SRC="artifacts/tourmap_2x2.jpg" WIDTH="24" HEIGHT="22" BORDER="0"></A></TD>
+<TD ROWSPAN="1" COLSPAN="2" WIDTH="20" HEIGHT="22">
+	<A HREF="javascript:changeImages('largeview', 'image8')"><IMG NAME="tourmap9" SRC="artifacts/tourmap_2x3.jpg" WIDTH="20" HEIGHT="22" BORDER="0"></A></TD>
+<TD WIDTH="1" HEIGHT="22">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="1" HEIGHT="22" BORDER="0"></TD>
+</TR>
+
+<TR>
+<TD ROWSPAN="1" COLSPAN="5" WIDTH="103" HEIGHT="14">
+	<IMG NAME="tourmap10" SRC="artifacts/tourmap_3x1.jpg" WIDTH="103" HEIGHT="14" BORDER="0"></TD>
+<TD ROWSPAN="1" COLSPAN="3" WIDTH="25" HEIGHT="14">
+	<A HREF="javascript:changeImages('largeview', 'image7')"><IMG NAME="tourmap11" SRC="artifacts/tourmap_3x2.jpg" WIDTH="25" HEIGHT="14" BORDER="0"></A></TD>
+<TD WIDTH="1" HEIGHT="14">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="1" HEIGHT="14" BORDER="0"></TD>
+</TR>
+
+<TR>
+<TD ROWSPAN="1" COLSPAN="3" WIDTH="90" HEIGHT="16">
+	<IMG NAME="tourmap12" SRC="artifacts/tourmap_4x1.jpg" WIDTH="90" HEIGHT="16" BORDER="0"></TD>
+<TD ROWSPAN="1" COLSPAN="4" WIDTH="24" HEIGHT="16">
+	<A HREF="javascript:changeImages('largeview', 'image10')"><IMG NAME="tourmap13" SRC="artifacts/tourmap_4x2.jpg" WIDTH="24" HEIGHT="16" BORDER="0"></A></TD>
+<TD ROWSPAN="1" COLSPAN="1" WIDTH="14" HEIGHT="16">
+	<IMG NAME="tourmap14" SRC="artifacts/tourmap_4x3.jpg" WIDTH="14" HEIGHT="16" BORDER="0"></TD>
+<TD ROWSPAN="2" COLSPAN="1" WIDTH="21" HEIGHT="19">
+	<A HREF="javascript:changeImages('largeview', 'image6')"><IMG NAME="tourmap15" SRC="artifacts/tourmap_4x4.jpg" WIDTH="21" HEIGHT="19" BORDER="0"></A></TD>
+<TD ROWSPAN="2" COLSPAN="4" WIDTH="42" HEIGHT="19">
+	<IMG NAME="tourmap16" SRC="artifacts/tourmap_4x5.jpg" WIDTH="42" HEIGHT="19" BORDER="0"></TD>
+<TD WIDTH="1" HEIGHT="16">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="1" HEIGHT="16" BORDER="0"></TD>
+</TR>
+
+<TR>
+<TD ROWSPAN="12" COLSPAN="1" WIDTH="70" HEIGHT="194">
+	<IMG NAME="tourmap17" SRC="artifacts/tourmap_5x1.jpg" WIDTH="70" HEIGHT="194" BORDER="0"></TD>
+<TD ROWSPAN="3" COLSPAN="3" WIDTH="26" HEIGHT="23">
+	<IMG NAME="tourmap18" SRC="artifacts/tourmap_5x2.jpg" WIDTH="26" HEIGHT="23" BORDER="0"></TD>
+<TD ROWSPAN="3" COLSPAN="4" WIDTH="32" HEIGHT="23">
+	<IMG NAME="tourmap19" SRC="artifacts/tourmap_5x3.jpg" WIDTH="32" HEIGHT="23" BORDER="0"></TD>
+<TD WIDTH="1" HEIGHT="3">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="1" HEIGHT="3" BORDER="0"></TD>
+</TR>
+
+<TR>
+<TD ROWSPAN="1" COLSPAN="3" WIDTH="26" HEIGHT="19">
+	<A HREF="javascript:changeImages('largeview', 'image5')"><IMG NAME="tourmap20" SRC="artifacts/tourmap_6x1.jpg" WIDTH="26" HEIGHT="19" BORDER="0"></A></TD>
+<TD ROWSPAN="1" COLSPAN="2" WIDTH="37" HEIGHT="19">
+	<IMG NAME="tourmap21" SRC="artifacts/tourmap_6x2.jpg" WIDTH="37" HEIGHT="19" BORDER="0"></TD>
+<TD WIDTH="1" HEIGHT="19">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="1" HEIGHT="19" BORDER="0"></TD>
+</TR>
+
+<TR>
+<TD ROWSPAN="2" COLSPAN="4" WIDTH="29" HEIGHT="19">
+	<A HREF="javascript:changeImages('largeview', 'image4')"><IMG NAME="tourmap22" SRC="artifacts/tourmap_7x1.jpg" WIDTH="29" HEIGHT="19" BORDER="0"></A></TD>
+<TD ROWSPAN="2" COLSPAN="1" WIDTH="34" HEIGHT="19">
+	<IMG NAME="tourmap23" SRC="artifacts/tourmap_7x2.jpg" WIDTH="34" HEIGHT="19" BORDER="0"></TD>
+<TD WIDTH="1" HEIGHT="1">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="1" HEIGHT="1" BORDER="0"></TD>
+</TR>
+
+<TR>
+<TD ROWSPAN="9" COLSPAN="7" WIDTH="58" HEIGHT="171">
+	<IMG NAME="tourmap24" SRC="artifacts/tourmap_8x1.jpg" WIDTH="58" HEIGHT="171" BORDER="0"></TD>
+<TD WIDTH="1" HEIGHT="18">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="1" HEIGHT="18" BORDER="0"></TD>
+</TR>
+
+<TR>
+<TD ROWSPAN="7" COLSPAN="5" WIDTH="63" HEIGHT="125">
+	<IMG NAME="tourmap25" SRC="artifacts/tourmap_9x1.jpg" WIDTH="63" HEIGHT="125" BORDER="0"></TD>
+<TD WIDTH="1" HEIGHT="14">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="1" HEIGHT="14" BORDER="0"></TD>
+</TR>
+
+<TR>
+<TD ROWSPAN="3" COLSPAN="2" WIDTH="15" HEIGHT="24">
+	<A HREF="javascript:changeImages('largeview', 'image1')"><IMG NAME="tourmap26" SRC="artifacts/tourmap_10x1.jpg" WIDTH="15" HEIGHT="24" BORDER="0"></A></TD>
+<TD WIDTH="1" HEIGHT="2">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="1" HEIGHT="2" BORDER="0"></TD>
+</TR>
+
+<TR>
+<TD ROWSPAN="3" COLSPAN="1" WIDTH="13" HEIGHT="25">
+	<A HREF="javascript:changeImages('largeview', 'image2')"><IMG NAME="tourmap27" SRC="artifacts/tourmap_11x1.jpg" WIDTH="13" HEIGHT="25" BORDER="0"></A></TD>
+<TD WIDTH="1" HEIGHT="2">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="1" HEIGHT="2" BORDER="0"></TD>
+</TR>
+
+<TR>
+<TD ROWSPAN="3" COLSPAN="1" WIDTH="17" HEIGHT="25">
+	<A HREF="javascript:changeImages('largeview', 'image3')"><IMG NAME="tourmap28" SRC="artifacts/tourmap_12x1.jpg" WIDTH="17" HEIGHT="25" BORDER="0"></A></TD>
+<TD WIDTH="1" HEIGHT="20">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="1" HEIGHT="20" BORDER="0"></TD>
+</TR>
+
+<TR>
+<TD ROWSPAN="4" COLSPAN="2" WIDTH="15" HEIGHT="115">
+	<IMG NAME="tourmap29" SRC="artifacts/tourmap_13x1.jpg" WIDTH="15" HEIGHT="115" BORDER="0"></TD>
+<TD WIDTH="1" HEIGHT="3">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="1" HEIGHT="3" BORDER="0"></TD>
+</TR>
+
+<TR>
+<TD ROWSPAN="3" COLSPAN="1" WIDTH="13" HEIGHT="112">
+	<IMG NAME="tourmap30" SRC="artifacts/tourmap_14x1.jpg" WIDTH="13" HEIGHT="112" BORDER="0"></TD>
+<TD WIDTH="1" HEIGHT="2">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="1" HEIGHT="2" BORDER="0"></TD>
+</TR>
+
+<TR>
+<TD ROWSPAN="2" COLSPAN="1" WIDTH="17" HEIGHT="110">
+	<IMG NAME="tourmap31" SRC="artifacts/tourmap_15x1.jpg" WIDTH="17" HEIGHT="110" BORDER="0"></TD>
+<TD WIDTH="1" HEIGHT="82">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="1" HEIGHT="82" BORDER="0"></TD>
+</TR>
+
+<TR>
+<TD ROWSPAN="1" COLSPAN="2" WIDTH="25" HEIGHT="28">
+	<A HREF="javascript:changeImages('largeview', 'image12')"><IMG NAME="tourmap32" SRC="artifacts/tourmap_16x1.jpg" WIDTH="25" HEIGHT="28" BORDER="0"></A></TD>
+<TD ROWSPAN="1" COLSPAN="3" WIDTH="38" HEIGHT="28">
+	<IMG NAME="tourmap33" SRC="artifacts/tourmap_16x2.jpg" WIDTH="38" HEIGHT="28" BORDER="0"></TD>
+<TD WIDTH="1" HEIGHT="28">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="1" HEIGHT="28" BORDER="0"></TD>
+</TR>
+
+<TR>
+<TD ROWSPAN="3" COLSPAN="13" WIDTH="191" HEIGHT="154">
+	<IMG NAME="tourmap34" SRC="artifacts/tourmap_17x1.jpg" WIDTH="191" HEIGHT="154" BORDER="0"></TD>
+<TD ROWSPAN="1" COLSPAN="1" WIDTH="17" HEIGHT="20">
+	<A HREF="javascript:changeImages('largeview', 'image13')"><IMG NAME="tourmap35" SRC="artifacts/tourmap_17x2.jpg" WIDTH="17" HEIGHT="20" BORDER="0"></A></TD>
+<TD ROWSPAN="1" COLSPAN="2" WIDTH="20" HEIGHT="20">
+	<A HREF="javascript:changeImages('largeview', 'image14')"><IMG NAME="tourmap36" SRC="artifacts/tourmap_17x3.jpg" WIDTH="20" HEIGHT="20" BORDER="0"></A></TD>
+<TD ROWSPAN="3" COLSPAN="2" WIDTH="145" HEIGHT="154">
+	<IMG NAME="tourmap37" SRC="artifacts/tourmap_17x4.jpg" WIDTH="145" HEIGHT="154" BORDER="0"></TD>
+<TD WIDTH="1" HEIGHT="20">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="1" HEIGHT="20" BORDER="0"></TD>
+</TR>
+
+<TR>
+<TD ROWSPAN="1" COLSPAN="1" WIDTH="17" HEIGHT="16">
+	<A HREF="javascript:changeImages('largeview', 'image15')"><IMG NAME="tourmap38" SRC="artifacts/tourmap_18x1.jpg" WIDTH="17" HEIGHT="16" BORDER="0"></A></TD>
+<TD ROWSPAN="1" COLSPAN="2" WIDTH="20" HEIGHT="16">
+	<A HREF="javascript:changeImages('largeview', 'image16')"><IMG NAME="tourmap39" SRC="artifacts/tourmap_18x2.jpg" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD>
+<TD WIDTH="1" HEIGHT="16">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="1" HEIGHT="16" BORDER="0"></TD>
+</TR>
+
+<TR>
+<TD ROWSPAN="1" COLSPAN="3" WIDTH="37" HEIGHT="118">
+	<IMG NAME="tourmap40" SRC="artifacts/tourmap_19x1.jpg" WIDTH="37" HEIGHT="118" BORDER="0"></TD>
+<TD WIDTH="1" HEIGHT="118">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="1" HEIGHT="118" BORDER="0"></TD>
+</TR>
+
+<TR>
+<TD WIDTH="70" HEIGHT="1">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="70" HEIGHT="1" BORDER="0"></TD>
+<TD WIDTH="14" HEIGHT="1">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="14" HEIGHT="1" BORDER="0"></TD>
+<TD WIDTH="6" HEIGHT="1">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="6" HEIGHT="1" BORDER="0"></TD>
+<TD WIDTH="6" HEIGHT="1">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="6" HEIGHT="1" BORDER="0"></TD>
+<TD WIDTH="7" HEIGHT="1">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="7" HEIGHT="1" BORDER="0"></TD>
+<TD WIDTH="5" HEIGHT="1">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="5" HEIGHT="1" BORDER="0"></TD>
+<TD WIDTH="6" HEIGHT="1">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="6" HEIGHT="1" BORDER="0"></TD>
+<TD WIDTH="14" HEIGHT="1">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="14" HEIGHT="1" BORDER="0"></TD>
+<TD WIDTH="21" HEIGHT="1">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="21" HEIGHT="1" BORDER="0"></TD>
+<TD WIDTH="4" HEIGHT="1">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="4" HEIGHT="1" BORDER="0"></TD>
+<TD WIDTH="1" HEIGHT="1">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="1" HEIGHT="1" BORDER="0"></TD>
+<TD WIDTH="3" HEIGHT="1">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="3" HEIGHT="1" BORDER="0"></TD>
+<TD WIDTH="34" HEIGHT="1">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="34" HEIGHT="1" BORDER="0"></TD>
+<TD WIDTH="17" HEIGHT="1">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="17" HEIGHT="1" BORDER="0"></TD>
+<TD WIDTH="13" HEIGHT="1">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="13" HEIGHT="1" BORDER="0"></TD>
+<TD WIDTH="7" HEIGHT="1">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="7" HEIGHT="1" BORDER="0"></TD>
+<TD WIDTH="8" HEIGHT="1">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="8" HEIGHT="1" BORDER="0"></TD>
+<TD WIDTH="137" HEIGHT="1">
+	<IMG NAME="blank" SRC="artifacts/blank.gif" WIDTH="137" HEIGHT="1" BORDER="0"></TD>
+</TR>
+</TABLE>
+<!-- End Table -->
+<font size="1">The black route is Cook's claimed route, the red is Cook's probable route.</font>
+      </td>
+<td valign="top">
+	<TABLE BORDER="0" CELLPADDING="0" CELLSPACING="0" width="405" height="295">
+	<tr>
+      		<td bgcolor="#FAFAFA" valign="center" align="center"><img NAME="largeview" src="artifacts/sverdruppass.jpg"><BR><font size="1"></font><br>
+      		</td>
+	</tr>
+	</table>
+</td>
+    </tr>
+    <tr>
+      <td bgcolor="#FFFFFF" valign="top"><img src="artifacts/horever.jpg" align="right"><font size="2">
+Jerry Kobalenko is the world's champion trekker on  Ellesmere Island, having&nbsp;traveled more miles there than Frederick Cook and  Robert Peary combined.&nbsp; He entertainingly recounts
+some of his  experiences&nbsp;in his recent book, <em>The Horizontal Everest</em>,
+and  relates a number of stories of explorers who visited Ellesmere.&nbsp;
+Jerry is  also an award winning photographer.&nbsp; He has kindly provided
+a number of  pictures taken along the route Dr. Cook followed in 1908-1909
+on his journey he  said took him to the North Pole.&nbsp; Click on the dots
+to follow Cook's route  and see some of the desolate beauty that remains
+unchanged nearly a hundred  years after he passed that way. Some additional pictures of Cook's igloo at Cape Hardy and the surrounding area are courtesy of Steven Appolloinaro and used by permission.
+</font>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+	</td>
+</tr>
+<tr>
+	<td>
+	<table border="0" width="100%">
+
+<tr>
+	<td align="left"><a href="anobib.html">&laquo;- Related writings</a></td>
+</tr>
+</table>
+	</td>
+</tr>
+</table>
+</body>
+
+</html>

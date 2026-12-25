@@ -1,0 +1,325 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+
+<head>
+
+  <meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
+  <title>Frederick A. Cook: from Hero to Humbug</title>
+
+
+  <script language="javaScript"><!--
+newimage0 = new Image();
+newimage0.src = "nav/nav_1x1.gif";
+newimage1 = new Image();
+newimage1.src = "nav/nav_1x2.gif";
+newimage2 = new Image();
+newimage2.src = "nav/nav_1x3.gif";
+newimage3 = new Image();
+newimage3.src = "nav/nav_1x4.gif";
+newimage4 = new Image();
+newimage4.src = "nav/nav_1x5.gif";
+newimage5 = new Image();
+newimage5.src = "nav/nav_1x6.gif";
+newimage6 = new Image();
+newimage6.src = "nav/nav_1x7.gif";
+newimage7 = new Image();
+newimage7.src = "cstory/photographs.gif";
+newimage8 = new Image();
+newimage8.src = "cstory/polecamp_sm.gif";
+newimage9 = new Image();
+newimage9.src = "cstory/flagpole_sm.gif";
+newimage10 = new Image();
+newimage10.src = "cstory/northpole_sm.gif";
+newimage11 = new Image();
+newimage11.src = "cstory/mending_sm.gif";
+newimage12 = new Image();
+newimage12.src = "cstory/map172_sm.gif";
+// -->
+  </script>
+  <script language="JavaScript"><!--
+var messages = new Array(
+"Cook's \"North Pole Igloo\" as published in 1911",
+"Cook's second picture at the \"North Pole\"",
+"Original print of Cook's photograph",
+"Short shadows",
+"\"Mending near the Pole\""
+);
+var flag = 0;
+var positions = new Array(1);
+var textnodes = new Array(2);
+function getpositions() {
+//table, tr, td, position to store
+myDocumentElements=document.getElementsByTagName("body");
+myBody=myDocumentElements.item(0);
+myTables=myBody.getElementsByTagName("table");
+myTRs=myTables.item(getpositions.arguments[0]).getElementsByTagName("tr");
+myTDs=myTRs.item(getpositions.arguments[1]).getElementsByTagName("td");
+myFonts = myTDs.item(getpositions.arguments[2]).getElementsByTagName("font");
+positions[getpositions.arguments[3]]= myFonts[0];
+}
+function changecaption() {
+//position, message, remove flag
+if(changecaption.arguments[2] == 1)
+{
+positions[changecaption.arguments[0]].removeChild(textnodes[changecaption.arguments[0]]);
+}
+textnodes[changecaption.arguments[0]]=document.createTextNode(messages[changecaption.arguments[1]]);
+positions[changecaption.arguments[0]].appendChild(textnodes[changecaption.arguments[0]]);
+}
+function loadinital()
+{
+getpositions(2,0,1,0);
+changecaption(0,0,0);
+getpositions(3,0,0,1);
+changecaption(1,2,0);
+}
+if (document.images) {
+image1 = new Image();
+image1.src = "cstory/polecamp.gif";
+image2 = new Image();
+image2.src = "cstory/flagpole.gif";
+image3 = new Image();
+image3.src = "cstory/northpole.gif";
+image4 = new Image();
+image4.src = "cstory/map172.gif";
+image5 = new Image();
+image5.src = "cstory/mending.gif";
+}
+function changeImages() {
+if (document.images) {
+for (var i=0; i<changeImages.arguments.length; i+=2) {
+document[changeImages.arguments[i]].src = eval(changeImages.arguments[i+1] + ".src");
+var largeview = changeImages.arguments[i];
+var image = changeImages.arguments[i + 1];
+var splitlargeview = largeview.split("largeview");
+var splitimage = image.split("image");
+if(splitlargeview[1] == "")
+{
+var tablenum = 1;
+var captionnumber = splitimage[1];
+captionnumber -= 1;
+tablenum -= 1;
+changecaption(tablenum,captionnumber,1);
+}
+else
+{
+var tablenum = splitlargeview[1];
+var captionnumber = splitimage[1];
+captionnumber -= 1;
+tablenum -= 1;
+changecaption(tablenum,captionnumber,1);
+}
+}
+}
+}
+// -->
+  </script>
+</head>
+
+
+<body onload="loadinital()">
+
+<table border="0" cellpadding="0" cellspacing="0" width="750">
+
+  <tbody>
+
+    <tr>
+
+      <td><!-- Begin NAV -->
+      <table border="0" cellpadding="0" cellspacing="0" height="25" width="725">
+
+        <tbody>
+
+          <tr>
+
+            <td rowspan="1" colspan="1" height="25" width="96"> <a href="biography.html"><img name="nav0" src="nav/nav_1x1.gif" border="0" height="25" width="96"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="107"> <a href="expeditions.html"><img name="nav1" src="nav/nav_1x2.gif" border="0" height="25" width="107"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="156"> <a href="controversy.html"><img name="nav2" src="nav/nav_1x3.gif" border="0" height="25" width="156"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="100"> <a href="cookstory.html"><img name="nav3" src="nav/nav_1x4.gif" border="0" height="25" width="100"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="116"> <a href="cookstory.html"><img name="nav4" src="nav/nav_1x5.gif" border="0" height="25" width="116"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="86"> <a href="artifacts.html"><img name="nav5" src="nav/nav_1x6.gif" border="0" height="25" width="86"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="64"> <a href="news/index.html"><img name="nav6" src="nav/nav_1x7.gif" border="0" height="25" width="64"></a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+<!-- End Nav --> <br>
+
+      <img src="cstory/photographs.gif"><br>
+
+      <table align="left" bgcolor="#e6e6e6" border="0" cellpadding="0" cellspacing="2" hspace="5">
+
+        <tbody>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image1')"><img src="cstory/polecamp_sm.gif" border="0" height="60" width="60"></a></td>
+
+            <td rowspan="2" align="center" bgcolor="#fafafa" width="250"><img name="largeview" src="cstory/polecamp.gif"><br>
+
+            <font size="1">&nbsp;</font></td>
+
+          </tr>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image2')"><img src="cstory/flagpole_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+All of Cook&rsquo;s pictures purporting to illustrate his climb of
+Mount McKinley
+in 1906 have been shown to be misrepresentations or out-and-out fakes,
+such
+as the one he claimed showed his climbing partner standing on the
+summit
+of the mountain itself.&nbsp; Likewise his diary shows
+discrepancies that
+cannot be reconciled with his published account.&nbsp; In fact, his
+two hoaxes
+show a great many commonalties of conception, technique and
+manufactured
+evidences of success.&nbsp; (See the article under News for a
+detailed look
+at the Mount McKinley hoax.)&nbsp; <br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; His polar pictures fare little
+better upon analysis.&nbsp;
+Opposite pages 300 and 301 in his book, Cook printed two pictures
+representing
+his igloo at the North Pole, which contain little detail and no
+discernible
+shadows.&nbsp; <a href="javascript:changeImages('largeview', 'image2')"><img src="camera.gif" border="0"></a> Cook
+attributed their washed-out
+appearance to the non-actinic light at the Pole, which caused a
+&ldquo;blue haze over
+everything&rdquo; and a diffuse effect on the film.&nbsp; <br>
+
+      <table align="right" bgcolor="#e6e6e6" border="0" cellpadding="0" cellspacing="2" hspace="5">
+
+        <tbody>
+
+          <tr>
+
+            <td rowspan="3" align="center" bgcolor="#fafafa" width="250"><img name="largeview2" src="cstory/northpole.gif"><br>
+
+            <font size="1">&nbsp;</font></td>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview2', 'image3')"><img src="cstory/northpole_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview2', 'image4')"><img src="cstory/map172_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview2', 'image5')"><img src="cstory/mending_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+&nbsp;&nbsp;&nbsp; Yet a photograph of the same igloo in
+Rudolph Franke's
+book is not spoiled by &ldquo;non-actinic
+light.&rdquo;&nbsp; The existence of a clear photograph
+of this igloo tends to show that the polar igloo picture, too, is a
+fake,
+since it destroys the reason Cook gave for the lack of definition in
+the
+ones he printed.&nbsp; <a href="javascript:changeImages('largeview2', 'image3')"><img src="camera.gif" border="0"></a>&nbsp; The
+original photo, recovered
+from the Library of Congress, strongly indicates that it has been
+intentionally
+overexposed in developing.&nbsp; This is shown by the light
+appearance of
+the pure black frame line.&nbsp; There is also evidence of
+selective dodging
+and burning to bring out some details, such as the igloo, and to
+obscure
+others.<br>
+
+&nbsp;&nbsp;&nbsp; Donald MacMillan reported that one of
+Cook&rsquo;s Inuit companions
+told him that this "polar igloo" was built near Cape Faraday on the
+eastern
+shore of Ellesmere Land in the spring of 1909. By that time Cook had
+abandoned
+one of his sledges and all of his dogs. No dogs and a portion of only
+one
+sledge are visible in either of Cook's polar igloo photographs, though
+he
+claimed to have two sledges and dogs at the Pole.<br>
+
+&nbsp;&nbsp;&nbsp; Other photographs indicate
+misrepresentation as well,
+when compared with original prints now in the Library of Congress. In
+the
+one opposite page 172, <a href="javascript:changeImages('largeview2', 'image4')"><img src="camera.gif" border="0"></a> the original
+shows definite shadows of measurable
+objects, none of which are long enough for even the highest sun angle
+Cook
+would have experienced on the outward trip&mdash;12 degrees. This
+picture must
+have been taken when the sun would have been at a far higher angle than
+implied
+by its position in the text.<br>
+
+&nbsp;&nbsp;&nbsp; Proponents have often pointed to one of
+Cook's photos
+as evidence in his favor. The one opposite page 269, labeled
+&ldquo;Mending near
+the Pole,&rdquo; <a href="javascript:changeImages('largeview2', 'image5')"><img src="camera.gif" border="0"></a> has shadows
+appropriate to a sun angle of 12 degrees,
+but this could be a coincidence or even an easily faked deception,
+which
+in isolation proves nothing. </td>
+
+    </tr>
+
+    <tr>
+
+      <td>
+      <table border="0" width="100%">
+
+        <tbody>
+
+          <tr>
+
+            <td align="left"><a href="sawinter.html">&laquo;-
+Cook's &ldquo;Stone Age Winter&rdquo;</a></td>
+
+            <td align="right"><a href="diaries.html">Cook's
+diaries -&raquo; </a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+      </td>
+
+    </tr>
+
+  </tbody>
+</table>
+
+</body>
+
+</html>

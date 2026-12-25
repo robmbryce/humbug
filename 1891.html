@@ -1,0 +1,339 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+
+<head>
+
+  
+  <meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
+
+  
+  <title>Frederick A. Cook: from Hero to Humbug</title>
+  <script language="javaScript"><!--
+newimage0 = new Image();
+newimage0.src = "nav/nav_1x1.gif";
+newimage1 = new Image();
+newimage1.src = "nav/nav_1x2.gif";
+newimage2 = new Image();
+newimage2.src = "nav/nav_1x3.gif";
+newimage3 = new Image();
+newimage3.src = "nav/nav_1x4.gif";
+newimage4 = new Image();
+newimage4.src = "nav/nav_1x5.gif";
+newimage5 = new Image();
+newimage5.src = "nav/nav_1x6.gif";
+newimage6 = new Image();
+newimage6.src = "nav/nav_1x7.gif";
+newimage7 = new Image();
+newimage7.src = "exped/1891.gif";
+newimage8 = new Image();
+newimage8.src = "exped/poster_sm.gif";
+newimage9 = new Image();
+newimage9.src = "exped/ngmembers_sm.gif";
+newimage10 = new Image();
+newimage10.src = "exped/redcliffe_sm.gif";
+newimage11 = new Image();
+newimage11.src = "exped/lamp_sm.gif";
+newimage12 = new Image();
+newimage12.src = "exped/igloo_sm.gif";
+newimage13 = new Image();
+newimage13.src = "exped/icemeeting_sm.gif";
+// -->
+  </script>
+
+  <script language="JavaScript"><!--
+
+	var messages = new Array(
+	"Poster for a Peary lecture",
+	"Left to right: Cook, Henson, Astrup, Verhoeff, Jo Peary, Peary",
+	"Redcliffe House",
+	"Dr. Cook amazes the Inuit",
+	"On the trail",
+	"The meeting on the ice"
+	);
+	var flag = 0;
+
+	var positions = new Array(2);
+	var textnodes = new Array(2);
+
+    function getpositions() {
+	//table, tr, td, position to store
+        myDocumentElements=document.getElementsByTagName("body");
+        myBody=myDocumentElements.item(0);
+        myTables=myBody.getElementsByTagName("table");
+        myTRs=myTables.item(getpositions.arguments[0]).getElementsByTagName("tr");
+        myTDs=myTRs.item(getpositions.arguments[1]).getElementsByTagName("td");
+        myFonts = myTDs.item(getpositions.arguments[2]).getElementsByTagName("font");
+
+        positions[getpositions.arguments[3]]= myFonts[0];
+
+    }
+
+
+   	function changecaption() {
+	//position, message, remove flag
+
+        if(changecaption.arguments[2] == 1)
+        {
+	  		positions[changecaption.arguments[0]].removeChild(textnodes[changecaption.arguments[0]]);
+		}
+
+        textnodes[changecaption.arguments[0]]=document.createTextNode(messages[changecaption.arguments[1]]);
+		positions[changecaption.arguments[0]].appendChild(textnodes[changecaption.arguments[0]]);
+    }
+
+
+function loadinital()
+{
+
+	getpositions(2,0,1,0);
+	changecaption(0,0,0);
+	getpositions(3,0,0,1);
+	changecaption(1,3,0);
+
+}
+
+
+
+if (document.images) {
+  image1 = new Image();
+  image1.src = "exped/poster.gif";
+  image2 = new Image();
+  image2.src = "exped/ngmembers.gif";
+  image3 = new Image();
+  image3.src = "exped/redcliffe.gif";
+  image4 = new Image();
+  image4.src = "exped/lamp.gif";
+  image5 = new Image();
+  image5.src = "exped/igloo.gif";
+  image6 = new Image();
+  image6.src = "exped/icemeeting.gif";
+
+
+
+}
+
+function changeImages() {
+  if (document.images) {
+    for (var i=0; i<changeImages.arguments.length; i+=2) {
+      document[changeImages.arguments[i]].src = eval(changeImages.arguments[i+1] + ".src");
+
+	  var largeview = changeImages.arguments[i];
+	  var image = changeImages.arguments[i + 1];
+
+	  var splitlargeview = largeview.split("largeview");
+	  var splitimage = image.split("image");
+
+	  if(splitlargeview[1] == "")
+	  {
+	  	var tablenum = 1;
+		var captionnumber = splitimage[1];
+		captionnumber -= 1;
+		tablenum -= 1;
+		changecaption(tablenum,captionnumber,1);
+
+	  }
+	  else
+	  {
+	  	var tablenum = splitlargeview[1];
+		var captionnumber = splitimage[1];
+		captionnumber -= 1;
+		tablenum -= 1;
+		changecaption(tablenum,captionnumber,1);
+	  }
+    }
+  }
+}
+
+
+
+// -->
+  </script>
+</head>
+
+
+<body onload="loadinital()">
+
+<table border="0" cellpadding="0" cellspacing="0" width="750">
+
+  <tbody>
+    <tr>
+
+	<td><!-- Begin NAV -->
+
+      <table border="0" cellpadding="0" cellspacing="0" height="25" width="725">
+
+
+        <tbody>
+          <tr>
+
+            <td rowspan="1" colspan="1" height="25" width="96">
+	<a href="biography.html"><img name="nav0" src="nav/nav_1x1.gif" border="0" height="25" width="96"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="107">
+	<a href="expeditions.html"><img name="nav1" src="nav/nav_1x2.gif" border="0" height="25" width="107"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="156">
+	<a href="controversy.html"><img name="nav2" src="nav/nav_1x3.gif" border="0" height="25" width="156"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="100">
+	<a href="oilafter.html"><img name="nav3" src="nav/nav_1x4.gif" border="0" height="25" width="100"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="116">
+	<a href="cookstory.html"><img name="nav4" src="nav/nav_1x5.gif" border="0" height="25" width="116"></a></td>
+
+
+            <td rowspan="1" colspan="1" height="25" width="86">
+	<a href="artifacts.html"><img name="nav5" src="nav/nav_1x6.gif" border="0" height="25" width="86"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="64">
+	<a href="news/index.html"><img name="nav6" src="nav/nav_1x7.gif" border="0" height="25" width="64"></a></td>
+
+          </tr>
+
+
+        </tbody>
+      </table>
+
+<!-- End Nav -->
+      <br>
+
+      <img src="exped/1891.gif"><br>
+
+      <table align="left" bgcolor="#e6e6e6" border="0" cellpadding="0" cellspacing="2" hspace="5">
+
+        <tbody>
+          <tr>
+
+    <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image1')"><img src="exped/poster_sm.gif" border="0" height="60" width="60"></a></td>
+
+    <td rowspan="3" align="center" bgcolor="#fafafa" width="250"><img name="largeview" src="exped/poster.gif"><br>
+            <font size="1">&nbsp;</font></td>
+
+
+          </tr>
+
+          <tr>
+
+    <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image2')"><img src="exped/ngmembers_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+          <tr>
+
+    <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image3')"><img src="exped/redcliffe_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+Peary&rsquo;s acceptance of Cook as his surgeon on his first full-scale expedition
+started the two men down a path that would intertwine their lives forever.&nbsp;
+The expedition sailed from New York aboard the <i>Kite</i> in June 1891.<a href="javascript:changeImages('largeview', 'image2')"><img src="camera.gif" border="0"></a>&nbsp; Its
+other members were a Norwegian skier, Eivind Astrup, Langdon Gibson, Peary&rsquo;s
+choice for second in command, John Verhoeff, who had training at Yale&rsquo;s Scientific
+School and who had contributed money to the expedition, Matthew Henson, Peary&rsquo;s
+manservant, and Peary&rsquo;s wife, Josephine.&nbsp; <br>
+
+
+&nbsp;&nbsp;&nbsp; On the outward voyage Peary&rsquo;s leg was fractured in an
+accident, but it was no test of Cook&rsquo;s medical skill, as the break did not
+need to be set.&nbsp; Rather, Cook gained Peary&rsquo;s confidence through his
+patience and unruffled calmness in every circumstance.&nbsp; By the time
+Peary&rsquo;s leg had healed in the spring, Gibson had fallen from Peary&rsquo;s favor
+and Cook became his second in command.<a href="javascript:changeImages('largeview', 'image3')"><img src="camera.gif" border="0"></a> &nbsp;<br>
+
+      <table align="right" bgcolor="#e6e6e6" border="0" cellpadding="0" cellspacing="2" hspace="5">
+
+        <tbody>
+          <tr>
+
+    <td rowspan="3" align="center" bgcolor="#fafafa" width="250"><img name="largeview2" src="exped/lamp.gif"><br>
+            <font size="1">&nbsp;</font></td>
+
+    <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview2', 'image4')"><img src="exped/lamp_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+          <tr>
+
+    <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview2', 'image5')"><img src="exped/igloo_sm.gif" border="0" height="60" width="60"></a></td>
+
+
+          </tr>
+
+          <tr>
+
+    <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview2', 'image6')"><img src="exped/icemeeting_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+        </tbody>
+      </table>
+
+&nbsp;&nbsp;&nbsp; After landing the expedition members constructed a partially
+pre-fabricated house and settled in for the winter.&nbsp;<br>
+
+&nbsp;&nbsp;&nbsp; Cook, who was appointed the expedition&rsquo;s nominal anthropologist,
+quickly established contact with the Inuit living in the area and during
+the winter took careful measurements of all of the members of the tribe who
+visited &ldquo;Redcliffe House.&rdquo;&nbsp; The Inuit were astonished at the white men&rsquo;s
+house and contents.&nbsp; There seemed no limit to its wonders and what the
+strangers might be capable of.&nbsp;<a href="javascript:changeImages('largeview2', 'image4')"><img src="camera.gif" border="0"></a> They called the oil lamp on the table
+&ldquo;baby sun&rdquo; and wanted to know if Cook was making his measurements so that
+he could create other people like them.&nbsp; <br>
+
+
+&nbsp;&nbsp;&nbsp; The object of the expedition was to cross Greenland west
+to east and to determine how far it extended northward.&nbsp; In May 1892,
+Peary, Gibson, Astrup, Cook and Henson set out.<a href="javascript:changeImages('largeview2', 'image5')"><img src="camera.gif" border="0"></a>&nbsp; Henson froze a heel
+early on and returned, but the others went about 130 miles before Peary chose
+Astrup to complete the trek with him. &nbsp;<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; Cook and Gibson returned to Redcliffe House without
+incident, and the summer passed.&nbsp; In August, when the <i>Kite</i> reappeared,
+Peary and Astrup had not, but they were sighted the next day, having accomplished
+their object, and had a dramatic reunion with a party from the ship that
+had gone up on the icecap to look for them. <a href="javascript:changeImages('largeview2', 'image6')"><img src="camera.gif" border="0"></a><br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; The expedition might have been a perfect success
+had not John Verhoeff disappeared shortly before the time of departure.&nbsp;
+
+Although his body was never found, it appears that he fell down a crevasse
+while crossing a glacier alone.&nbsp; Apparently, Verhoeff had planned to
+stay in Greenland and establish an independent reputation as an explorer
+and did not intend to return with the expedition.&nbsp; &nbsp;<br>
+
+&nbsp;&nbsp;&nbsp; Cook was recognized in Peary&rsquo;s book, <i>Northward over the
+&ldquo;Great Ice,&rdquo;</i> for both his medical and anthropological work.</td>
+
+    </tr>
+
+    <tr>
+
+	<td>
+      <table border="0" width="100%">
+
+        <tbody>
+          <tr>
+
+	<td align="left"><a href="expeditions.html">&laquo;- Index</a></td>
+
+
+	<td align="right"><a href="1893.html">1893-1894: Cook strikes out on his own -&raquo;
+
+            </a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+      </td>
+
+    </tr>
+
+  </tbody>
+</table>
+
+</body>
+
+</html>

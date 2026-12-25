@@ -1,0 +1,249 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+
+<head>
+
+  <meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
+  <title>Frederick A. Cook: from Hero to Humbug</title>
+
+
+  <script language="javaScript"><!--
+newimage0 = new Image();
+newimage0.src = "nav/nav_1x1.gif";
+newimage1 = new Image();
+newimage1.src = "nav/nav_1x2.gif";
+newimage2 = new Image();
+newimage2.src = "nav/nav_1x3.gif";
+newimage3 = new Image();
+newimage3.src = "nav/nav_1x4.gif";
+newimage4 = new Image();
+newimage4.src = "nav/nav_1x5.gif";
+newimage5 = new Image();
+newimage5.src = "nav/nav_1x6.gif";
+newimage6 = new Image();
+newimage6.src = "nav/nav_1x7.gif";
+newimage7 = new Image();
+newimage7.src = "cstory/glacial.gif";
+newimage8 = new Image();
+newimage8.src = "cstory/gisland_sm.gif";
+newimage9 = new Image();
+newimage9.src = "cstory/iceisland_sm.gif";
+// -->
+  </script>
+  <script language="JavaScript"><!--
+var messages = new Array(
+"\"The Glacial Island\" as published by Cook",
+"Lantern slide version showing solid land at right"
+);
+var flag = 0;
+var positions = new Array(1);
+var textnodes = new Array(1);
+function getpositions() {
+//table, tr, td, position to store
+myDocumentElements=document.getElementsByTagName("body");
+myBody=myDocumentElements.item(0);
+myTables=myBody.getElementsByTagName("table");
+myTRs=myTables.item(getpositions.arguments[0]).getElementsByTagName("tr");
+myTDs=myTRs.item(getpositions.arguments[1]).getElementsByTagName("td");
+myFonts = myTDs.item(getpositions.arguments[2]).getElementsByTagName("font");
+positions[getpositions.arguments[3]]= myFonts[0];
+}
+function changecaption() {
+//position, message, remove flag
+if(changecaption.arguments[2] == 1)
+{
+positions[changecaption.arguments[0]].removeChild(textnodes[changecaption.arguments[0]]);
+}
+textnodes[changecaption.arguments[0]]=document.createTextNode(messages[changecaption.arguments[1]]);
+positions[changecaption.arguments[0]].appendChild(textnodes[changecaption.arguments[0]]);
+}
+function loadinital()
+{
+getpositions(2,0,1,0);
+changecaption(0,0,0);
+}
+if (document.images) {
+image1 = new Image();
+image1.src = "cstory/gisland.gif";
+image2 = new Image();
+image2.src = "cstory/iceisland.gif";
+}
+function changeImages() {
+if (document.images) {
+for (var i=0; i<changeImages.arguments.length; i+=2) {
+document[changeImages.arguments[i]].src = eval(changeImages.arguments[i+1] + ".src");
+var largeview = changeImages.arguments[i];
+var image = changeImages.arguments[i + 1];
+var splitlargeview = largeview.split("largeview");
+var splitimage = image.split("image");
+if(splitlargeview[1] == "")
+{
+var tablenum = 1;
+var captionnumber = splitimage[1];
+captionnumber -= 1;
+tablenum -= 1;
+changecaption(tablenum,captionnumber,1);
+}
+else
+{
+var tablenum = splitlargeview[1];
+var captionnumber = splitimage[1];
+captionnumber -= 1;
+tablenum -= 1;
+changecaption(tablenum,captionnumber,1);
+}
+}
+}
+}
+// -->
+  </script>
+</head>
+
+
+<body onload="loadinital()">
+
+<table border="0" cellpadding="0" cellspacing="0" width="750">
+
+  <tbody>
+
+    <tr>
+
+      <td><!-- Begin NAV -->
+      <table border="0" cellpadding="0" cellspacing="0" height="25" width="725">
+
+        <tbody>
+
+          <tr>
+
+            <td rowspan="1" colspan="1" height="25" width="96"> <a href="biography.html"><img name="nav0" src="nav/nav_1x1.gif" border="0" height="25" width="96"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="107"> <a href="expeditions.html"><img name="nav1" src="nav/nav_1x2.gif" border="0" height="25" width="107"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="156"> <a href="controversy.html"><img name="nav2" src="nav/nav_1x3.gif" border="0" height="25" width="156"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="100"> <a href="cookstory.html"><img name="nav3" src="nav/nav_1x4.gif" border="0" height="25" width="100"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="116"> <a href="cookstory.html"><img name="nav4" src="nav/nav_1x5.gif" border="0" height="25" width="116"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="86"> <a href="artifacts.html"><img name="nav5" src="nav/nav_1x6.gif" border="0" height="25" width="86"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="64"> <a href="news/index.html"><img name="nav6" src="nav/nav_1x7.gif" border="0" height="25" width="64"></a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+<!-- End Nav --> <br>
+
+      <img src="cstory/glacial.gif"><br>
+
+      <table align="left" bgcolor="#e6e6e6" border="0" cellpadding="0" cellspacing="2" hspace="5">
+
+        <tbody>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image1')"><img src="cstory/gisland_sm.gif" border="0" height="60" width="60"></a></td>
+
+            <td rowspan="2" align="center" bgcolor="#fafafa" width="250"><img name="largeview" src="cstory/gisland.gif"><br>
+
+            <font size="1">&nbsp;</font></td>
+
+          </tr>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image2')"><img src="cstory/iceisland_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+A far better candidate for an ice island is the Glacial Island that
+Cook
+said he crossed between the 87th and 88th parallels. His description of
+it
+fits almost exactly the ice islands now known to drift within two
+degrees
+of the Pole exactly where Cook says he crossed it.&nbsp;
+But his photograph of it, like that of Bradley Land, has proven
+fraudulent.<br>
+
+&nbsp;&nbsp;&nbsp; Wally Herbert found a differently
+cropped lanternslide
+of this picture among Cook's photographic material donated to the
+Library
+of Congress.&nbsp; It shows substantial, rocky land on the
+right-hand margin, an
+impossibility at the reported position of the Glacial Island.&nbsp;
+      <a href="javascript:changeImages('largeview', 'image2')"><img src="camera.gif" border="0"></a><br>
+
+&nbsp;&nbsp;&nbsp; But how could Cook have dreamed up an
+ice island before
+any had been discovered? There were precedents. Norwegian explorer
+Fridtjof
+Nansen had mentioned in his book, <i>Farthest North</i>,
+that he passed over undulating
+country covered with snow far at sea. In <i>Nearest the Pole</i>,
+Peary described
+crossing "several large level old floes, which my Eskimos at once
+remarked,
+looked as if they did not move even in summer," and several berg-like
+pieces
+of ice discolored with sand were noted.<br>
+
+&nbsp;&nbsp;&nbsp; Many of the features and incidents
+described along Cook's
+route from his jumping off place to his Glacial Island will sound
+familiar
+to anyone who has studied the previous writings of Cook and Peary. The
+distortions
+of the sun at low altitudes and the descriptions of ice flowers forming
+along
+new ice can be found in <i>Through the First Antarctic Night</i>.
+The sudden storm
+on the pack ice has a close parallel in a hurricane at Annoatok
+described
+in Cook's winter diary of 1907-08. The collapse of the igloo on the
+arctic
+pack is very similar to the collapse of an igloo in 1892, as described
+in
+Peary&rsquo;s <i>Northward Over the "Great Ice",</i>
+and Cook's crossing of the Big Lead
+shares much with Peary's description of that same accomplishment in <i>Nearest
+the Pole</i>. </td>
+
+    </tr>
+
+    <tr>
+
+      <td>
+      <table border="0" width="100%">
+
+        <tbody>
+
+          <tr>
+
+            <td align="left"><a href="bland.html">&laquo;-
+Bradley Land</a></td>
+
+            <td align="right"><a href="poledes.html">Cook's
+descriptions of conditions at the Pole -&raquo; </a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+      </td>
+
+    </tr>
+
+  </tbody>
+</table>
+
+</body>
+
+</html>

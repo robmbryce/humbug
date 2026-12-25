@@ -1,0 +1,272 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+
+<head>
+
+  <meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
+  <title>Frederick A. Cook: from Hero to Humbug</title>
+
+
+  <script language="javaScript"><!--
+newimage0 = new Image();
+newimage0.src = "nav/nav_1x1.gif";
+newimage1 = new Image();
+newimage1.src = "nav/nav_1x2.gif";
+newimage2 = new Image();
+newimage2.src = "nav/nav_1x3.gif";
+newimage3 = new Image();
+newimage3.src = "nav/nav_1x4.gif";
+newimage4 = new Image();
+newimage4.src = "nav/nav_1x5.gif";
+newimage5 = new Image();
+newimage5.src = "nav/nav_1x6.gif";
+newimage6 = new Image();
+newimage6.src = "nav/nav_1x7.gif";
+newimage7 = new Image();
+newimage7.src = "cstory/bland.gif";
+newimage8 = new Image();
+newimage8.src = "cstory/sledge_sm.gif";
+newimage9 = new Image();
+newimage9.src = "cstory/t3_sm.gif";
+newimage10 = new Image();
+newimage10.src = "cstory/bradleyland_sm.gif";
+newimage11 = new Image();
+newimage11.src = "cstory/renbay_sm.jpg";
+// -->
+  </script>
+  <script language="JavaScript"><!--
+var messages = new Array(
+"\"The New Land\"",
+"A genuine ice island",
+"\"Bradley Land\"",
+"Ren Bay"
+);
+var flag = 0;
+var positions = new Array(1);
+var textnodes = new Array(1);
+function getpositions() {
+//table, tr, td, position to store
+myDocumentElements=document.getElementsByTagName("body");
+myBody=myDocumentElements.item(0);
+myTables=myBody.getElementsByTagName("table");
+myTRs=myTables.item(getpositions.arguments[0]).getElementsByTagName("tr");
+myTDs=myTRs.item(getpositions.arguments[1]).getElementsByTagName("td");
+myFonts = myTDs.item(getpositions.arguments[2]).getElementsByTagName("font");
+positions[getpositions.arguments[3]]= myFonts[0];
+}
+function changecaption() {
+//position, message, remove flag
+if(changecaption.arguments[2] == 1)
+{
+positions[changecaption.arguments[0]].removeChild(textnodes[changecaption.arguments[0]]);
+}
+textnodes[changecaption.arguments[0]]=document.createTextNode(messages[changecaption.arguments[1]]);
+positions[changecaption.arguments[0]].appendChild(textnodes[changecaption.arguments[0]]);
+}
+function loadinital()
+{
+getpositions(2,0,1,0);
+changecaption(0,0,0);
+}
+if (document.images) {
+image1 = new Image();
+image1.src = "cstory/sledge.gif";
+image2 = new Image();
+image2.src = "cstory/t3.gif";
+image3 = new Image();
+image3.src = "cstory/bradleyland.gif";
+image4 = new Image();
+image4.src = "cstory/renbay.jpg";
+}
+function changeImages() {
+if (document.images) {
+for (var i=0; i<changeImages.arguments.length; i+=2) {
+document[changeImages.arguments[i]].src = eval(changeImages.arguments[i+1] + ".src");
+if(changeImages.arguments[i].charAt((changeImages.arguments[i].length) - 1) != 'w')
+{
+var tablenum = changeImages.arguments[i].charAt((changeImages.arguments[i].length) - 1);
+var captionnumber = changeImages.arguments[i + 1].charAt((changeImages.arguments[i + 1].length) - 1);
+captionnumber -= 1;
+tablenum -= 1;
+changecaption(tablenum,captionnumber,1);
+}
+else
+{
+var tablenum = 1;
+var captionnumber = changeImages.arguments[i + 1].charAt((changeImages.arguments[i + 1].length) - 1);
+captionnumber -= 1;
+tablenum -= 1;
+changecaption(tablenum,captionnumber,1);
+}
+}
+}
+}
+// -->
+  </script>
+</head>
+
+
+<body onload="loadinital()">
+
+<table border="0" cellpadding="0" cellspacing="0" width="750">
+
+  <tbody>
+
+    <tr>
+
+      <td><!-- Begin NAV -->
+      <table border="0" cellpadding="0" cellspacing="0" height="25" width="725">
+
+        <tbody>
+
+          <tr>
+
+            <td rowspan="1" colspan="1" height="25" width="96"> <a href="biography.html"><img name="nav0" src="nav/nav_1x1.gif" border="0" height="25" width="96"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="107"> <a href="expeditions.html"><img name="nav1" src="nav/nav_1x2.gif" border="0" height="25" width="107"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="156"> <a href="controversy.html"><img name="nav2" src="nav/nav_1x3.gif" border="0" height="25" width="156"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="100"> <a href="cookstory.html"><img name="nav3" src="nav/nav_1x4.gif" border="0" height="25" width="100"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="116"> <a href="cookstory.html"><img name="nav4" src="nav/nav_1x5.gif" border="0" height="25" width="116"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="86"> <a href="artifacts.html"><img name="nav5" src="nav/nav_1x6.gif" border="0" height="25" width="86"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="64"> <a href="news/index.html"><img name="nav6" src="nav/nav_1x7.gif" border="0" height="25" width="64"></a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+<!-- End Nav --> <br>
+
+      <img src="cstory/bland.gif"><br>
+
+      <table align="left" bgcolor="#e6e6e6" border="0" cellpadding="0" cellspacing="2" hspace="5">
+
+        <tbody>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image1')"><img src="cstory/sledge_sm.gif" border="0" height="60" width="60"></a></td>
+
+            <td rowspan="4" align="center" bgcolor="#fafafa"><img name="largeview" src="cstory/sledge.gif"><br>
+
+            <font size="1">&nbsp;</font></td>
+
+          </tr>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image2')"><img src="cstory/t3_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image3')"><img src="cstory/bradleyland_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image4')"><img src="cstory/renbay_sm.jpg" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+Cook described two islands lying at about 85 degrees North, which he
+named
+Bradley Land.&nbsp; These islands, like Peary&rsquo;s
+&ldquo;Crocker Land,&rdquo; do not exist,
+yet Cook's partisans have tried to resuscitate Cook&rsquo;s
+credibility by linking
+&ldquo;Bradley Land&rdquo; to a discovery made in the Arctic
+only since Dr. Cook's death.&nbsp; <br>
+
+&nbsp;&nbsp;&nbsp; After World War II, aerial
+reconnaissance revealed a number
+of large tabular bergs drifting slowly clockwise in the arctic basin
+north
+of Ellesmere Island. Several arctic researchers and scientists have
+suggested
+these so-called ice islands&mdash;breakaway pieces of its ancient
+ice shelf&mdash;are
+probably what Cook mistook for &ldquo;Bradley Land,&rdquo; and
+Cook's advocates have
+repeated these statements to support the doctor's claim.&nbsp; <a href="javascript:changeImages('largeview', 'image2')"><img src="camera.gif" border="0"></a><br>
+
+&nbsp;&nbsp;&nbsp; Cook gave this description of
+&ldquo;Bradley Land&rdquo;: &ldquo;The lower
+coast resembled Heiberg Island, with mountains and high valleys. The
+upper
+coast I estimated as being about one thousand feet high, flat, and
+covered
+with a thin sheet ice.&rdquo; <br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; Ice islands are no more than
+100 to 200 feet thick,
+total. They are nearly flat with only rolling undulations and rise only
+about
+25 feet above sea level. Cook's &ldquo;Bradley Land&rdquo;
+therefore does not remotely
+resemble an ice island, or even an ice island magnified by mirage. And
+Cook
+published two pictures of the high, mountainous land he called
+&ldquo;Bradley Land.&rdquo;&nbsp; <a href="javascript:changeImages('largeview', 'image3')"><img src="camera.gif" border="0"></a><br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; Cook's Inuit companions are
+reported to have said
+these pictures were of two small islands off the northwest coast of
+Axel
+Heiberg Island; others believe they are of the coast of Heiberg Island
+itself,
+though the pictures have never been duplicated.&nbsp; <br>
+
+&nbsp;&nbsp;&nbsp; Ren Bay <a href="javascript:changeImages('largeview', 'image4')"><img src="camera.gif" border="0"></a>
+has been suggested as the site.&nbsp; Ellesmere trekker Jerry
+Kobalenko
+reports he could not match the picture exactly to that site, but Cook
+might have taken it at a time when fog obscured prominent landmarks, as
+he did in Alaska, making it impossible to duplicate now.&nbsp; In
+each
+picture the photographer is standing on a point above the flat
+ice.&nbsp; Kobalenko&rsquo;s was taken off a ten-foot hillock.
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td>
+      <table border="0" width="100%">
+
+        <tbody>
+
+          <tr>
+
+            <td align="left"><a href="refuted.html">&laquo;-
+Cook's evidence refuted</a></td>
+
+            <td align="right"><a href="glacial.html">The
+Glacial Island -&raquo; </a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+      </td>
+
+    </tr>
+
+  </tbody>
+</table>
+
+</body>
+
+</html>

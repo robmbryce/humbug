@@ -1,0 +1,29 @@
+{% comment %}
+  News index in Basic2Col markup: full text of each post, newest first (no excerpts).
+  Used by _layouts/home.html on /news/ and every /news/pageN/.
+{% endcomment %}
+{% assign posts_list = paginator.posts | default: site.posts %}
+
+{% for post in posts_list %}
+<div class="post" id="post-{{ post.date | date: '%s' }}">
+
+	<h2><a href="{{ site.baseurl }}{{ post.url }}" rel="bookmark">{{ post.title }}</a></h2>
+
+	<p class="date">{{ post.date | date: "%B %-d, %Y" }}</p>
+
+	<div class="story">
+
+{{ post.content }}
+
+	</div>
+
+	<p class="info">
+		{{ post.category | default: post.categories.first }}
+	</p>
+
+</div>
+{% endfor %}
+
+{% if paginator %}
+  {% include post-pagination.html %}
+{% endif %}

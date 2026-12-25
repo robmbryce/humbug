@@ -1,0 +1,271 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+
+<head>
+
+  <meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
+  <title>Frederick A. Cook: from Hero to Humbug</title>
+
+
+  <script language="javaScript"><!--
+newimage0 = new Image();
+newimage0.src = "nav/nav_1x1.gif";
+newimage1 = new Image();
+newimage1.src = "nav/nav_1x2.gif";
+newimage2 = new Image();
+newimage2.src = "nav/nav_1x3.gif";
+newimage3 = new Image();
+newimage3.src = "nav/nav_1x4.gif";
+newimage4 = new Image();
+newimage4.src = "nav/nav_1x5.gif";
+newimage5 = new Image();
+newimage5.src = "nav/nav_1x6.gif";
+newimage6 = new Image();
+newimage6.src = "nav/nav_1x7.gif";
+newimage7 = new Image();
+newimage7.src = "oilafter/leavenworth.gif";
+newimage8 = new Image();
+newimage8.src = "oilafter/bars_sm.gif";
+newimage9 = new Image();
+newimage9.src = "oilafter/train_sm.gif";
+newimage10 = new Image();
+newimage10.src = "oilafter/newera_sm.gif";
+newimage11 = new Image();
+newimage11.src = "oilafter/release_sm.gif";
+newimage12 = new Image();
+newimage12.src = "oilafter/thompson_sm.gif";
+// -->
+  </script>
+  <script language="JavaScript"><!--
+var messages = new Array(
+"Cook behind bars",
+"On the way to Levenworth",
+"The New Era",
+"Released on parole",
+"Dr. Thompson and Dr. Cook",
+"Cook's Grave Marker at Buffalo"
+);
+var flag = 0;
+var positions = new Array(2);
+var textnodes = new Array(2);
+function getpositions() {
+//table, tr, td, position to store
+myDocumentElements=document.getElementsByTagName("body");
+myBody=myDocumentElements.item(0);
+myTables=myBody.getElementsByTagName("table");
+myTRs=myTables.item(getpositions.arguments[0]).getElementsByTagName("tr");
+myTDs=myTRs.item(getpositions.arguments[1]).getElementsByTagName("td");
+myFonts = myTDs.item(getpositions.arguments[2]).getElementsByTagName("font");
+positions[getpositions.arguments[3]]= myFonts[0];
+}
+function changecaption() {
+//position, message, remove flag
+if(changecaption.arguments[2] == 1)
+{
+positions[changecaption.arguments[0]].removeChild(textnodes[changecaption.arguments[0]]);
+}
+textnodes[changecaption.arguments[0]]=document.createTextNode(messages[changecaption.arguments[1]]);
+positions[changecaption.arguments[0]].appendChild(textnodes[changecaption.arguments[0]]);
+}
+function loadinital()
+{
+getpositions(2,0,1,0);
+changecaption(0,0,0);
+}
+if (document.images) {
+image1 = new Image();
+image1.src = "oilafter/bars.gif";
+image2 = new Image();
+image2.src = "oilafter/train.gif";
+image3 = new Image();
+image3.src = "oilafter/newera.gif";
+image4 = new Image();
+image4.src = "oilafter/release.gif";
+image5 = new Image();
+image5.src = "oilafter/thompson.gif";
+}
+function changeImages() {
+if (document.images) {
+for (var i=0; i<changeImages.arguments.length; i+=2) {
+document[changeImages.arguments[i]].src = eval(changeImages.arguments[i+1] + ".src");
+var largeview = changeImages.arguments[i];
+var image = changeImages.arguments[i + 1];
+var splitlargeview = largeview.split("largeview");
+var splitimage = image.split("image");
+if(splitlargeview[1] == "")
+{
+var tablenum = 1;
+var captionnumber = splitimage[1];
+captionnumber -= 1;
+tablenum -= 1;
+changecaption(tablenum,captionnumber,1);
+}
+else
+{
+var tablenum = splitlargeview[1];
+var captionnumber = splitimage[1];
+captionnumber -= 1;
+tablenum -= 1;
+changecaption(tablenum,captionnumber,1);
+}
+}
+}
+}
+// -->
+  </script>
+</head>
+
+
+<body onload="loadinital()">
+
+<table border="0" cellpadding="0" cellspacing="0" width="750">
+
+  <tbody>
+
+    <tr>
+
+      <td><!-- Begin NAV -->
+      <table border="0" cellpadding="0" cellspacing="0" height="25" width="725">
+
+        <tbody>
+
+          <tr>
+
+            <td rowspan="1" colspan="1" height="25" width="96"> <a href="biography.html"><img name="nav0" src="nav/nav_1x1.gif" border="0" height="25" width="96"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="107"> <a href="expeditions.html"><img name="nav1" src="nav/nav_1x2.gif" border="0" height="25" width="107"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="156"> <a href="controversy.html"><img name="nav2" src="nav/nav_1x3.gif" border="0" height="25" width="156"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="100"> <a href="oilafter.html"><img name="nav3" src="nav/nav_1x4.gif" border="0" height="25" width="100"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="116"> <a href="cookstory.html"><img name="nav4" src="nav/nav_1x5.gif" border="0" height="25" width="116"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="86"> <a href="artifacts.html"><img name="nav5" src="nav/nav_1x6.gif" border="0" height="25" width="86"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="64"> <a href="news/index.html"><img name="nav6" src="nav/nav_1x7.gif" border="0" height="25" width="64"></a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+<!-- End Nav --> <br>
+
+      <img src="oilafter/leavenworth.gif"><br>
+
+      <table align="left" bgcolor="#e6e6e6" border="0" cellpadding="0" cellspacing="2" hspace="5">
+
+        <tbody>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image1')"><img src="oilafter/bars_sm.gif" border="0" height="60" width="60"></a></td>
+
+            <td rowspan="5" align="center" bgcolor="#fafafa" width="250"><img name="largeview" src="oilafter/bars.gif"><br>
+            <font size="1">&nbsp;</font>
+            </td>
+
+          </tr>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image2')"><img src="oilafter/train_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image3')"><img src="oilafter/newera_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image4')"><img src="oilafter/release_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image5')"><img src="oilafter/thompson_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+After his appeals were exhausted, Cook went to Leavenworth
+in 1925.&nbsp;<a href="javascript:changeImages('largeview', 'image2')"><img src="camera.gif" border="0"></a>&nbsp;He
+became the night warden of the prison hospital, invented
+a dietary regimen to help recovering drug addicts, taught in the
+literacy
+program, lectured on his experiences in exploration, and became the
+most
+popular man in the prison.&nbsp; He also managed to rehabilitate
+himself
+somewhat with the public through the numerous high-minded articles he
+published
+in the prison&rsquo;s paper, <i>The New Era</i>, <a href="javascript:changeImages('largeview', 'image3')"><img src="camera.gif" border="0"></a>&nbsp;which
+he distributed at government
+expense.&nbsp; In 1926, Roald Amundsen visited him at Leavenworth
+as a token
+of friendship from the <i>Belgica</i> days.&nbsp; When
+Cook was paroled in March
+1930, he was news again as a result.&nbsp;<a href="javascript:changeImages('largeview', 'image4')"><img src="camera.gif" border="0"></a>&nbsp;<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; His plans for a post-prison
+career all fell through,
+however.&nbsp; He could find no market for the writings that he had
+produced
+in prison, and the government forbade him from lecturing on his
+experiences
+there.&nbsp; He was reduced to helping out in his
+friend&rsquo;s ophthalmology
+practice in Chicago, as his physician&rsquo;s credentials were now
+long out of
+date and his own eyesight failing badly.&nbsp;<a href="javascript:changeImages('largeview', 'image5')"><img src="camera.gif" border="0"></a>&nbsp;<br>
+
+&nbsp;&nbsp;&nbsp;&nbsp; Cook spent most of the last
+five years of his life
+shuttling from Chicago to New York and New Jersey, where he stayed with
+his daughters and sister.&nbsp; He died of complications of a
+cerebral hemorrhage
+in 1940, but not before reasserting his claim to have discovered the
+North
+Pole in several ways.&nbsp; <a href="http://www.findagrave.com/cgi-bin/fg.cgi?page=g&amp;GRid=2827">He
+is buried in Forest Lawn Cemetery</a> in Buffalo,
+New York.&nbsp; </td>
+
+    </tr>
+
+    <tr>
+
+      <td>
+      <table border="0" width="100%">
+
+        <tbody>
+
+          <tr>
+
+            <td align="left"><a href="downfall.html">&laquo;-
+Cook's Downfall</a></td>
+
+            <td align="right"><a href="pm.html">Post-mortem
+-&raquo; </a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+      </td>
+
+    </tr>
+
+  </tbody>
+</table>
+
+</body>
+
+</html>

@@ -1,0 +1,237 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+
+<head>
+
+  <meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
+  <title>Frederick A. Cook: from Hero to Humbug</title>
+
+
+  <script language="javaScript"><!--
+newimage0 = new Image();
+newimage0.src = "nav/nav_1x1.gif";
+newimage1 = new Image();
+newimage1.src = "nav/nav_1x2.gif";
+newimage2 = new Image();
+newimage2.src = "nav/nav_1x3.gif";
+newimage3 = new Image();
+newimage3.src = "nav/nav_1x4.gif";
+newimage4 = new Image();
+newimage4.src = "nav/nav_1x5.gif";
+newimage5 = new Image();
+newimage5.src = "nav/nav_1x6.gif";
+newimage6 = new Image();
+newimage6.src = "nav/nav_1x7.gif";
+newimage7 = new Image();
+newimage7.src = "pcon/return.gif";
+newimage8 = new Image();
+newimage8.src = "pcon/reception_sm.gif";
+newimage9 = new Image();
+newimage9.src = "pcon/arch_sm.gif";
+newimage10 = new Image();
+newimage10.src = "pcon/dinner_sm.gif";
+newimage11 = new Image();
+newimage11.src = "pcon/challtoon_sm.gif";
+// -->
+  </script>
+  <script language="JavaScript"><!--
+var messages = new Array(
+"Cook reaches New York",
+"The Triumphal Arch",
+"Arctic Club dinner",
+"Cook at Carnegie Hall"
+);
+var flag = 0;
+var positions = new Array(1);
+var textnodes = new Array(1);
+function getpositions() {
+//table, tr, td, position to store
+myDocumentElements=document.getElementsByTagName("body");
+myBody=myDocumentElements.item(0);
+myTables=myBody.getElementsByTagName("table");
+myTRs=myTables.item(getpositions.arguments[0]).getElementsByTagName("tr");
+myTDs=myTRs.item(getpositions.arguments[1]).getElementsByTagName("td");
+myFonts = myTDs.item(getpositions.arguments[2]).getElementsByTagName("font");
+positions[getpositions.arguments[3]]= myFonts[0];
+}
+function changecaption() {
+//position, message, remove flag
+if(changecaption.arguments[2] == 1)
+{
+positions[changecaption.arguments[0]].removeChild(textnodes[changecaption.arguments[0]]);
+}
+textnodes[changecaption.arguments[0]]=document.createTextNode(messages[changecaption.arguments[1]]);
+positions[changecaption.arguments[0]].appendChild(textnodes[changecaption.arguments[0]]);
+}
+function loadinital()
+{
+getpositions(2,0,1,0);
+changecaption(0,0,0);
+}
+if (document.images) {
+image1 = new Image();
+image1.src = "pcon/reception.gif";
+image2 = new Image();
+image2.src = "pcon/arch.gif";
+image3 = new Image();
+image3.src = "pcon/dinner.gif";
+image4 = new Image();
+image4.src = "pcon/challtoon.gif";
+}
+function changeImages() {
+if (document.images) {
+for (var i=0; i<changeImages.arguments.length; i+=2) {
+document[changeImages.arguments[i]].src = eval(changeImages.arguments[i+1] + ".src");
+var largeview = changeImages.arguments[i];
+var image = changeImages.arguments[i + 1];
+var splitlargeview = largeview.split("largeview");
+var splitimage = image.split("image");
+if(splitlargeview[1] == "")
+{
+var tablenum = 1;
+var captionnumber = splitimage[1];
+captionnumber -= 1;
+tablenum -= 1;
+changecaption(tablenum,captionnumber,1);
+}
+else
+{
+var tablenum = splitlargeview[1];
+var captionnumber = splitimage[1];
+captionnumber -= 1;
+tablenum -= 1;
+changecaption(tablenum,captionnumber,1);
+}
+}
+}
+}
+// -->
+  </script>
+</head>
+
+
+<body onload="loadinital()">
+
+<table border="0" cellpadding="0" cellspacing="0" width="750">
+
+  <tbody>
+
+    <tr>
+
+      <td><!-- Begin NAV -->
+      <table border="0" cellpadding="0" cellspacing="0" height="25" width="725">
+
+        <tbody>
+
+          <tr>
+
+            <td rowspan="1" colspan="1" height="25" width="96"> <a href="biography.html"><img name="nav0" src="nav/nav_1x1.gif" border="0" height="25" width="96"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="107"> <a href="expeditions.html"><img name="nav1" src="nav/nav_1x2.gif" border="0" height="25" width="107"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="156"> <a href="controversy.html"><img name="nav2" src="nav/nav_1x3.gif" border="0" height="25" width="156"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="100"> <a href="oilafter.html"><img name="nav3" src="nav/nav_1x4.gif" border="0" height="25" width="100"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="116"> <a href="cookstory.html"><img name="nav4" src="nav/nav_1x5.gif" border="0" height="25" width="116"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="86"> <a href="artifacts.html"><img name="nav5" src="nav/nav_1x6.gif" border="0" height="25" width="86"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="64"> <a href="news/index.html"><img name="nav6" src="nav/nav_1x7.gif" border="0" height="25" width="64"></a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+<!-- End Nav --> <br>
+
+      <img src="pcon/return.gif"><br>
+
+      <table align="left" bgcolor="#e6e6e6" border="0" cellpadding="0" cellspacing="2" hspace="5">
+
+        <tbody>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image1')"><img src="pcon/reception_sm.gif" border="0" height="60" width="60"></a></td>
+
+            <td rowspan="4" align="center" bgcolor="#fafafa" width="250"><img name="largeview" src="pcon/reception.gif"><br>
+
+            <font size="1">&nbsp;</font></td>
+
+          </tr>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image2')"><img src="pcon/arch_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image3')"><img src="pcon/dinner_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image4')"><img src="pcon/challtoon_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+Cook arrived in New York on September 21, 1909 and was given a
+hero&rsquo;s reception.&nbsp;
+A hundred-thousand people lined a parade route that culminated with a
+grand
+canvas arch. <a href="javascript:changeImages('largeview', 'image2')"><img src="camera.gif" border="0"></a>&nbsp; The
+next day he was given a monster dinner by the
+Arctic Club at the Waldorf Astoria <a href="javascript:changeImages('largeview', 'image3')"><img src="camera.gif" border="0"></a>&nbsp; and
+a few nights later delivered
+his first public lecture at Carnegie Hall.&nbsp; <a href="javascript:changeImages('largeview', 'image4')"><img src="camera.gif" border="0"></a>&nbsp;
+Meanwhile, Peary
+continued to heap doubt about Cook&rsquo;s truthfulness from Nova
+Scota.&nbsp; Initially
+Cook was the public&rsquo;s favorite because of his modest and
+gentlemanly demeanor
+in the face of these bitter attacks that made Peary seem nothing more
+than
+a very poor loser, but before long a skillful press campaign mounted by
+Peary&rsquo;s
+backers began to undermine Cook&rsquo;s credibility. </td>
+
+    </tr>
+
+    <tr>
+
+      <td>
+      <table border="0" width="100%">
+
+        <tbody>
+
+          <tr>
+
+            <td align="left"><a href="controversy.html">&laquo;-
+Polar Controversy Index</a></td>
+
+            <td align="right"><a href="testimony.html">The
+Eskimo Testimony -&raquo; </a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+      </td>
+
+    </tr>
+
+  </tbody>
+</table>
+
+</body>
+
+</html>

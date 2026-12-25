@@ -1,0 +1,260 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+
+<head>
+
+  <meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
+  <title>Frederick A. Cook: from Hero to Humbug</title>
+
+
+  <script language="javaScript"><!--
+newimage0 = new Image();
+newimage0.src = "nav/nav_1x1.gif";
+newimage1 = new Image();
+newimage1.src = "nav/nav_1x2.gif";
+newimage2 = new Image();
+newimage2.src = "nav/nav_1x3.gif";
+newimage3 = new Image();
+newimage3.src = "nav/nav_1x4.gif";
+newimage4 = new Image();
+newimage4.src = "nav/nav_1x5.gif";
+newimage5 = new Image();
+newimage5.src = "nav/nav_1x6.gif";
+newimage6 = new Image();
+newimage6.src = "nav/nav_1x7.gif";
+newimage7 = new Image();
+newimage7.src = "cstory/astronomical.gif";
+newimage8 = new Image();
+newimage8.src = "cstory/sextant_sm.gif";
+newimage9 = new Image();
+newimage9.src = "cstory/ob1_sm.gif";
+newimage10 = new Image();
+newimage10.src = "cstory/ob2_sm.gif";
+newimage11 = new Image();
+newimage11.src = "cstory/shadowdial_sm.gif";
+// -->
+  </script>
+  <script language="JavaScript"><!--
+var messages = new Array(
+"",
+"Cook's obersvations as published 1911",
+"Cook's obersvations as published 1913",
+"Cook's \"Shadow Dial\""
+);
+var flag = 0;
+var positions = new Array(1);
+var textnodes = new Array(1);
+function getpositions() {
+//table, tr, td, position to store
+myDocumentElements=document.getElementsByTagName("body");
+myBody=myDocumentElements.item(0);
+myTables=myBody.getElementsByTagName("table");
+myTRs=myTables.item(getpositions.arguments[0]).getElementsByTagName("tr");
+myTDs=myTRs.item(getpositions.arguments[1]).getElementsByTagName("td");
+myFonts = myTDs.item(getpositions.arguments[2]).getElementsByTagName("font");
+positions[getpositions.arguments[3]]= myFonts[0];
+}
+function changecaption() {
+//position, message, remove flag
+if(changecaption.arguments[2] == 1)
+{
+positions[changecaption.arguments[0]].removeChild(textnodes[changecaption.arguments[0]]);
+}
+textnodes[changecaption.arguments[0]]=document.createTextNode(messages[changecaption.arguments[1]]);
+positions[changecaption.arguments[0]].appendChild(textnodes[changecaption.arguments[0]]);
+}
+function loadinital()
+{
+getpositions(2,0,1,0);
+changecaption(0,0,0);
+}
+if (document.images) {
+image1 = new Image();
+image1.src = "cstory/sextant.gif";
+image2 = new Image();
+image2.src = "cstory/ob1.gif";
+image3 = new Image();
+image3.src = "cstory/ob2.gif";
+image4 = new Image();
+image4.src = "cstory/shadowdial.gif";
+}
+function changeImages() {
+if (document.images) {
+for (var i=0; i<changeImages.arguments.length; i+=2) {
+document[changeImages.arguments[i]].src = eval(changeImages.arguments[i+1] + ".src");
+var largeview = changeImages.arguments[i];
+var image = changeImages.arguments[i + 1];
+var splitlargeview = largeview.split("largeview");
+var splitimage = image.split("image");
+if(splitlargeview[1] == "")
+{
+var tablenum = 1;
+var captionnumber = splitimage[1];
+captionnumber -= 1;
+tablenum -= 1;
+changecaption(tablenum,captionnumber,1);
+}
+else
+{
+var tablenum = splitlargeview[1];
+var captionnumber = splitimage[1];
+captionnumber -= 1;
+tablenum -= 1;
+changecaption(tablenum,captionnumber,1);
+}
+}
+}
+}
+// -->
+  </script>
+</head>
+
+
+<body onload="loadinital()">
+
+<table border="0" cellpadding="0" cellspacing="0" width="750">
+
+  <tbody>
+
+    <tr>
+
+      <td><!-- Begin NAV -->
+      <table border="0" cellpadding="0" cellspacing="0" height="25" width="725">
+
+        <tbody>
+
+          <tr>
+
+            <td rowspan="1" colspan="1" height="25" width="96"> <a href="biography.html"><img name="nav0" src="nav/nav_1x1.gif" border="0" height="25" width="96"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="107"> <a href="expeditions.html"><img name="nav1" src="nav/nav_1x2.gif" border="0" height="25" width="107"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="156"> <a href="controversy.html"><img name="nav2" src="nav/nav_1x3.gif" border="0" height="25" width="156"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="100"> <a href="cookstory.html"><img name="nav3" src="nav/nav_1x4.gif" border="0" height="25" width="100"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="116"> <a href="cookstory.html"><img name="nav4" src="nav/nav_1x5.gif" border="0" height="25" width="116"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="86"> <a href="artifacts.html"><img name="nav5" src="nav/nav_1x6.gif" border="0" height="25" width="86"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="64"> <a href="news/index.html"><img name="nav6" src="nav/nav_1x7.gif" border="0" height="25" width="64"></a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+<!-- End Nav -->
+      <br>
+
+      <img src="cstory/astronomical.gif"><br>
+
+      <table align="left" bgcolor="#e6e6e6" border="0" cellpadding="0" cellspacing="2" hspace="5">
+
+        <tbody>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image1')"><img src="cstory/sextant_sm.gif" border="0" height="60" width="60"></a></td>
+
+            <td rowspan="4" align="center" bgcolor="#fafafa"><img name="largeview" src="cstory/sextant.gif"><br>
+
+            <font size="1">&nbsp;</font></td>
+
+          </tr>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image2')"><img src="cstory/ob1_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image3')"><img src="cstory/ob2_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image4')"><img src="cstory/shadowdial_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+One of the most significant parts of Rost&rsquo;s analysis had to
+do with Cook&rsquo;s
+astronomical observations' errors. He called attention to suspicious
+revisions
+done to them between the first edition of <i>My Attainment of
+the Pole</i> and subsequent
+ones, which could not be explained away as typographical.&nbsp; <a href="javascript:changeImages('largeview', 'image2')"><img src="camera.gif" border="0"></a> The revisions
+as presented in the third edition <a href="javascript:changeImages('largeview', 'image3')"><img src="camera.gif" border="0"></a> gave the same,
+required
+results as those in the first, while neatly correcting a fatal internal
+mathematical
+error the originals contained that would have brought into question the
+observer's
+basic competence with navigational instruments.&nbsp; Rost deduced
+from this that Cook had intentionally adjusted the observations to
+correct
+this fatal error.<br>
+
+&nbsp;&nbsp;&nbsp; The astronomer Dennis Rawlins has
+concluded that the mistake
+of making the difference between the semi-diameter of the sun in a
+double-limb
+reading half what it should have been indicates that Cook&rsquo;s
+ability with
+a sextant was negligible.<br>
+
+&nbsp;&nbsp;&nbsp; Many other curiosities result from a
+close examination of the technical
+aspects of Cook&rsquo;s narrative.&nbsp; To mention just one,
+Cook tried to prove
+he knew he was at the Pole by the constancy of the length of a
+man&rsquo;s shadow
+throughout any given day.&nbsp; He illustrated this concept by a
+&ldquo;shadow
+dial.&rdquo; <a href="javascript:changeImages('largeview', 'image4')"><img src="camera.gif" border="0"></a> A sharp-eyed
+reviewer noticed his mistake: that the
+diagram shows the shadow coming back to the same position after twelve
+hours,
+not twenty-four.
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td>
+      <table border="0" width="100%">
+
+        <tbody>
+
+          <tr>
+
+            <td align="left"><a href="attacked.html">&laquo;-
+Cook's story attacked</a></td>
+
+            <td align="right"><a href="refuted.html">Cook's
+story refuted -&raquo;
+            </a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+      </td>
+
+    </tr>
+
+  </tbody>
+</table>
+
+</body>
+
+</html>

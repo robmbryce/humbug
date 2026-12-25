@@ -1,0 +1,15 @@
+<!-- begin sidebar -->
+<div id="sidebar">
+<ul>
+
+	<li id="linkcat-2" class="linkcat"><h2>Blogroll</h2>
+	<ul class='xoxo blogroll'>
+{% for link in site.data.blogroll %}
+<li><a href="{{ link.url | escape }}"{% if link.title %} title="{{ link.title | escape }}"{% endif %}>{{ link.name | escape }}</a></li>
+{% endfor %}
+	</ul>
+</li>
+
+</ul>
+</div>
+<!-- end sidebar -->

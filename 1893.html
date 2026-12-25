@@ -1,0 +1,396 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+
+<head>
+
+
+  
+  <meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
+
+  
+
+
+  
+  <title>Frederick A. Cook: from Hero to Humbug</title>
+  <script language="javaScript"><!--
+newimage0 = new Image();
+newimage0.src = "nav/nav_1x1.gif";
+newimage1 = new Image();
+newimage1.src = "nav/nav_1x2.gif";
+newimage2 = new Image();
+newimage2.src = "nav/nav_1x3.gif";
+newimage3 = new Image();
+newimage3.src = "nav/nav_1x4.gif";
+newimage4 = new Image();
+newimage4.src = "nav/nav_1x5.gif";
+newimage5 = new Image();
+newimage5.src = "nav/nav_1x6.gif";
+newimage6 = new Image();
+newimage6.src = "nav/nav_1x7.gif";
+newimage7 = new Image();
+newimage7.src = "exped/1893.gif";
+newimage8 = new Image();
+newimage8.src = "exped/miranda_sm.gif";
+newimage9 = new Image();
+newimage9.src = "exped/broadside_sm.gif";
+newimage10 = new Image();
+newimage10.src = "exped/greenad_sm.gif";
+newimage11 = new Image();
+newimage11.src = "exped/sukkertoppen_sm.gif";
+newimage12 = new Image();
+newimage12.src = "exped/rigel_sm.gif";
+newimage13 = new Image();
+newimage13.src = "exped/aclub_sm.gif";
+// -->
+  </script>
+  
+  <script language="JavaScript"><!--
+var messages = new Array(
+"Miranda strikes the iceberg",
+"Broadside for Cook's exhibit",
+"One of Cook's recruitment ads",
+"Stranded at Sukkertoppen",
+"On the Rigel",
+"Arctic Club Logo"
+);
+var flag = 0;
+var positions = new Array(2);
+var textnodes = new Array(2);
+function getpositions() {
+//table, tr, td, position to store
+myDocumentElements=document.getElementsByTagName("body");
+myBody=myDocumentElements.item(0);
+myTables=myBody.getElementsByTagName("table");
+myTRs=myTables.item(getpositions.arguments[0]).getElementsByTagName("tr");
+myTDs=myTRs.item(getpositions.arguments[1]).getElementsByTagName("td");
+myFonts = myTDs.item(getpositions.arguments[2]).getElementsByTagName("font");
+positions[getpositions.arguments[3]]= myFonts[0];
+}
+function changecaption() {
+//position, message, remove flag
+if(changecaption.arguments[2] == 1)
+{
+positions[changecaption.arguments[0]].removeChild(textnodes[changecaption.arguments[0]]);
+}
+textnodes[changecaption.arguments[0]]=document.createTextNode(messages[changecaption.arguments[1]]);
+positions[changecaption.arguments[0]].appendChild(textnodes[changecaption.arguments[0]]);
+}
+function loadinital()
+{
+getpositions(2,0,1,0);
+changecaption(0,0,0);
+getpositions(3,0,0,1);
+changecaption(1,2,0);
+}
+if (document.images) {
+image1 = new Image();
+image1.src = "exped/miranda.gif";
+image2 = new Image();
+image2.src = "exped/broadside.gif";
+image3 = new Image();
+image3.src = "exped/greenad.gif";
+image4 = new Image();
+image4.src = "exped/sukkertoppen.gif";
+image5 = new Image();
+image5.src = "exped/rigel.gif";
+image6 = new Image();
+image6.src = "exped/aclub.gif";
+}
+function changeImages() {
+if (document.images) {
+for (var i=0; i<changeImages.arguments.length; i+=2) {
+document[changeImages.arguments[i]].src = eval(changeImages.arguments[i+1] + ".src");
+var largeview = changeImages.arguments[i];
+var image = changeImages.arguments[i + 1];
+var splitlargeview = largeview.split("largeview");
+var splitimage = image.split("image");
+if(splitlargeview[1] == "")
+{
+var tablenum = 1;
+var captionnumber = splitimage[1];
+captionnumber -= 1;
+tablenum -= 1;
+changecaption(tablenum,captionnumber,1);
+}
+else
+{
+var tablenum = splitlargeview[1];
+var captionnumber = splitimage[1];
+captionnumber -= 1;
+tablenum -= 1;
+changecaption(tablenum,captionnumber,1);
+}
+}
+}
+}
+// -->
+  </script>
+</head>
+
+
+<body onload="loadinital()">
+
+
+<table border="0" cellpadding="0" cellspacing="0" width="750">
+
+
+  <tbody>
+
+
+    <tr>
+
+
+      <td><!-- Begin NAV -->
+      
+      <table border="0" cellpadding="0" cellspacing="0" height="25" width="725">
+
+
+        <tbody>
+
+
+          <tr>
+
+
+            <td rowspan="1" colspan="1" height="25" width="96"> <a href="biography.html"><img name="nav0" src="nav/nav_1x1.gif" border="0" height="25" width="96"></a></td>
+
+
+            <td rowspan="1" colspan="1" height="25" width="107"> <a href="expeditions.html"><img name="nav1" src="nav/nav_1x2.gif" border="0" height="25" width="107"></a></td>
+
+
+            <td rowspan="1" colspan="1" height="25" width="156"> <a href="controversy.html"><img name="nav2" src="nav/nav_1x3.gif" border="0" height="25" width="156"></a></td>
+
+
+            <td rowspan="1" colspan="1" height="25" width="100"> <a href="oilafter.html"><img name="nav3" src="nav/nav_1x4.gif" border="0" height="25" width="100"></a></td>
+
+
+            <td rowspan="1" colspan="1" height="25" width="116"> <a href="cookstory.html"><img name="nav4" src="nav/nav_1x5.gif" border="0" height="25" width="116"></a></td>
+
+
+            <td rowspan="1" colspan="1" height="25" width="86"> <a href="artifacts.html"><img name="nav5" src="nav/nav_1x6.gif" border="0" height="25" width="86"></a></td>
+
+
+            <td rowspan="1" colspan="1" height="25" width="64"> <a href="news/index.html"><img name="nav6" src="nav/nav_1x7.gif" border="0" height="25" width="64"></a></td>
+
+
+          </tr>
+
+
+        
+        </tbody>
+      
+      </table>
+
+
+<!-- End Nav --> <br>
+
+
+      <img src="exped/1893.gif"><br>
+
+
+      
+      <table align="left" bgcolor="#e6e6e6" border="0" cellpadding="0" cellspacing="2" hspace="5">
+
+
+        <tbody>
+
+
+          <tr>
+
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image1')"><img src="exped/miranda_sm.gif" border="0" height="60" width="60"></a></td>
+
+
+            <td rowspan="2" align="center" bgcolor="#fafafa" width="250"><img name="largeview" src="exped/miranda.gif"><br>
+            <font size="1">&nbsp;</font>
+
+            </td>
+
+
+          </tr>
+
+
+          <tr>
+
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image2')"><img src="exped/broadside_sm.gif" border="0" height="60" width="60"></a></td>
+
+
+          </tr>
+
+
+        
+        </tbody>
+      
+      </table>
+
+
+Cook gave up his chance to return to Greenland on Peary&rsquo;s
+next expedition
+when Peary denied him the right to publish his observations of the
+Inuit,
+whose medical and social peculiarities set him to thinking in new
+ways.&nbsp;
+Instead, he chaperoned the son of a rich Yale professor to Greenland on
+the
+yacht <i>Zeta</i>.&nbsp; The trip itself was of little
+significance and could scarcely
+be called an expedition, as it only visited the settlements of Danish
+Greenland,
+but it was on this voyage that Cook began to lay plans for an Antarctic
+expedition
+of his own.&nbsp; He hoped to finance it by a series of
+lectures.&nbsp; As
+a draw, he exhibited two Labrador children, Mikok and Kahlahkatak, who
+Cook
+called &ldquo;Willie&rdquo; and &ldquo;Clara,&rdquo;
+whose parents gave him permission to take them
+to the United States.&nbsp; Cook appeared with them in a number of
+eastern
+cities during 1893-94, representing them as specimens of genuine wild
+Eskimos,
+although they lived in modern circumstances in Labrador. <a href="javascript:changeImages('largeview', 'image2')"><img src="camera.gif" border="0"></a>&nbsp; He
+also exhibited them along with a group of other Labrador
+Eskimos, who were left stranded after Chicago&rsquo;s
+World&rsquo;s Columbian Exposition,
+at Huber&rsquo;s Dime Museum in New York.&nbsp; After one of
+the adults died, Cook
+ended his shows, but appeared with Willie before the New York medical
+societies,
+where he gave papers on his medical observations of the North
+Greenlanders.<br>
+
+
+      
+      <table align="right" bgcolor="#e6e6e6" border="0" cellpadding="0" cellspacing="2" hspace="5">
+
+
+        <tbody>
+
+
+          <tr>
+
+
+            <td rowspan="4" align="center" bgcolor="#fafafa" width="250"><img name="largeview2" src="exped/greenad.gif"><br>
+            <font size="1">&nbsp;</font>
+
+            </td>
+
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview2', 'image3')"><img src="exped/greenad_sm.gif" border="0" height="60" width="60"></a></td>
+
+
+          </tr>
+
+
+          <tr>
+
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview2', 'image4')"><img src="exped/sukkertoppen_sm.gif" border="0" height="60" width="60"></a></td>
+
+
+          </tr>
+
+
+          <tr>
+
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview2', 'image5')"><img src="exped/rigel_sm.gif" border="0" height="60" width="60"></a></td>
+
+
+          </tr>
+
+
+          <tr>
+
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview2', 'image6')"><img src="exped/aclub_sm.gif" border="0" height="60" width="60"></a></td>
+
+
+          </tr>
+
+
+        
+        </tbody>
+      
+      </table>
+
+
+&nbsp;&nbsp;&nbsp; When his lectures failed to bring in the
+needed cash,
+Cook organized a &ldquo;tourist excursion&rdquo; to Greenland. <a href="javascript:changeImages('largeview2', 'image3')"><img src="camera.gif" border="0"></a>&nbsp;
+The voyage attracted well-heeled Ivy Leaguers and their illustrious
+professors,
+but was plagued by disaster from beginning to end.&nbsp; The iron
+steamer <i>Miranda</i>, which Cook had been warned was not
+appropriate for ice work, struck
+an iceberg, but was not fatally holed. After repair, she reached
+Greenland,
+only to rip out her bottom on a sunken reef near Sukkertoppen. <a href="javascript:changeImages('largeview2', 'image4')"><img src="camera.gif" border="0"></a>&nbsp;&nbsp;
+Cook accompanied a boat sailed by an expert Inuit
+pilot and Danish-Inuit crew 90 miles north to Holsteinborg, where he
+secured
+the aid of the Gloucester fisherman <i>Rigel</i>, which
+accompanied the crippled <i>Miranda</i> as she attempted
+to reach
+home.&nbsp; When the <i>Miranda</i> foundered
+in Davis Strait, all were safely transferred to the <i>Rigel</i>.
+      <a href="javascript:changeImages('largeview2', 'image5')"><img src="camera.gif" border="0"></a>&nbsp;
+But Cook cleared little money over his expenses from this ill-fated
+voyage.&nbsp;
+The most notable outcome of the expedition was the formation of the
+Arctic Club
+by its young participants. <a href="javascript:changeImages('largeview2', 'image6')"><img src="camera.gif" border="0"></a>&nbsp; The
+Arctic Club eventually
+enrolled most of the active American explorers, and in time was
+absorbed
+by the Explorers Club of New York.</td>
+
+
+    </tr>
+
+
+    <tr>
+
+
+      <td>
+      
+      <table border="0" width="100%">
+
+
+        <tbody>
+
+
+          <tr>
+
+
+            <td align="left"><a href="1891.html">&laquo;-
+1891-92 : Peary&rsquo;s North Greenland Expedition</a></td>
+
+
+            <td align="right"><a href="1895.html">1895-1902
+Antarctica -&raquo; </a></td>
+
+
+          </tr>
+
+
+        
+        </tbody>
+      
+      </table>
+
+
+      </td>
+
+
+    </tr>
+
+
+  
+  </tbody>
+</table>
+
+
+</body>
+
+</html>

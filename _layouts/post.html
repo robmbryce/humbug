@@ -1,0 +1,23 @@
+---
+layout: basic2col
+---
+
+<div class="post" id="post-{{ page.date | date: '%s' }}">
+
+	<h2><a href="{{ site.baseurl }}{{ page.url }}" rel="bookmark">{{ page.title }}</a></h2>
+
+	<p class="info">Written on {{ page.date | date: "%B %-d, %Y" }} </p>
+
+	<div class="story">
+
+{{ content }}
+
+	</div>
+
+	<div class="info">
+		<p>Filed in:  {{ page.category | default: page.categories.first }}. </p>
+	</div>
+
+</div>
+
+{% include post-nav.html %}

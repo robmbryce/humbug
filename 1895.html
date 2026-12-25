@@ -1,0 +1,628 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+
+<head>
+
+
+  
+  <meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
+
+  
+
+
+  
+  <title>Frederick A. Cook: from Hero to Humbug</title>
+  <script language="javaScript"><!--
+newimage0 = new Image();
+newimage0.src = "nav/nav_1x1.gif";
+newimage1 = new Image();
+newimage1.src = "nav/nav_1x2.gif";
+newimage2 = new Image();
+newimage2.src = "nav/nav_1x3.gif";
+newimage3 = new Image();
+newimage3.src = "nav/nav_1x4.gif";
+newimage4 = new Image();
+newimage4.src = "nav/nav_1x5.gif";
+newimage5 = new Image();
+newimage5.src = "nav/nav_1x6.gif";
+newimage6 = new Image();
+newimage6.src = "nav/nav_1x7.gif";
+newimage7 = new Image();
+newimage7.src = "exped/1895.gif";
+newimage8 = new Image();
+newimage8.src = "exped/belgica_sm.gif";
+newimage9 = new Image();
+newimage9.src = "exped/antlogo_sm.gif";
+newimage10 = new Image();
+newimage10.src = "exped/ona_sm.gif";
+newimage11 = new Image();
+newimage11.src = "exped/reef_sm.gif";
+newimage12 = new Image();
+newimage12.src = "exped/straits_sm.gif";
+newimage13 = new Image();
+newimage13.src = "exped/sledgep_sm.gif";
+newimage14 = new Image();
+newimage14.src = "exped/midwinter_sm.gif";
+newimage15 = new Image();
+newimage15.src = "exped/belcook_sm.gif";
+newimage16 = new Image();
+newimage16.src = "exped/fcra_sm.gif";
+newimage17 = new Image();
+newimage17.src = "exped/cutting_sm.gif";
+newimage18 = new Image();
+newimage18.src = "exped/escape_sm.gif";
+newimage19 = new Image();
+newimage19.src = "exped/storm_sm.gif";
+newimage20 = new Image();
+newimage20.src = "exped/tfan_sm.gif";
+newimage21 = new Image();
+newimage21.src = "exped/erik_sm.gif";
+// -->
+  </script>
+  
+  <script language="JavaScript"><!--
+var messages = new Array(
+"Belgica",
+"American Antarctic Expedition Logo",
+"An Ona women",
+"The Belgica nearly founders",
+"In the Gelarche Strait",
+"Sledging on Brabant Island (Dr. Cook at lower right)",
+"Midwinter by Moonlight",
+"Dr. Cook was adaptable",
+"Cook and Amundsen",
+"Sawing a channel",
+"Escape",
+"In the \"Roaring Forties\"",
+"Through the First Antarctic Night",
+"Erik in the ice"
+);
+var flag = 0;
+var positions = new Array(3);
+var textnodes = new Array(3);
+function getpositions() {
+//table, tr, td, position to store
+myDocumentElements=document.getElementsByTagName("body");
+myBody=myDocumentElements.item(0);
+myTables=myBody.getElementsByTagName("table");
+myTRs=myTables.item(getpositions.arguments[0]).getElementsByTagName("tr");
+myTDs=myTRs.item(getpositions.arguments[1]).getElementsByTagName("td");
+myFonts = myTDs.item(getpositions.arguments[2]).getElementsByTagName("font");
+positions[getpositions.arguments[3]]= myFonts[0];
+}
+function changecaption() {
+//position, message, remove flag
+if(changecaption.arguments[2] == 1)
+{
+positions[changecaption.arguments[0]].removeChild(textnodes[changecaption.arguments[0]]);
+}
+textnodes[changecaption.arguments[0]]=document.createTextNode(messages[changecaption.arguments[1]]);
+positions[changecaption.arguments[0]].appendChild(textnodes[changecaption.arguments[0]]);
+}
+function loadinital()
+{
+getpositions(2,0,1,0);
+changecaption(0,0,0);
+getpositions(3,0,0,1);
+changecaption(1,5,0);
+getpositions(4,0,1,2);
+changecaption(2,9,0);
+}
+if (document.images) {
+image1 = new Image();
+image1.src = "exped/belgica.gif";
+image2 = new Image();
+image2.src = "exped/antlogo.gif";
+image3 = new Image();
+image3.src = "exped/ona.gif";
+image4 = new Image();
+image4.src = "exped/reef.gif";
+image5 = new Image();
+image5.src = "exped/straits.gif";
+image6 = new Image();
+image6.src = "exped/sledgep.gif";
+image7 = new Image();
+image7.src = "exped/midwinter.gif";
+image8 = new Image();
+image8.src = "exped/belcook.gif";
+image9 = new Image();
+image9.src = "exped/fcra.gif";
+image10 = new Image();
+image10.src = "exped/cutting.gif";
+image11 = new Image();
+image11.src = "exped/escape.gif";
+image12 = new Image();
+image12.src = "exped/storm.gif";
+image13 = new Image();
+image13.src = "exped/tfan.gif";
+image14 = new Image();
+image14.src = "exped/erik.gif";
+}
+function changeImages() {
+if (document.images) {
+for (var i=0; i<changeImages.arguments.length; i+=2) {
+document[changeImages.arguments[i]].src = eval(changeImages.arguments[i+1] + ".src");
+var largeview = changeImages.arguments[i];
+var image = changeImages.arguments[i + 1];
+var splitlargeview = largeview.split("largeview");
+var splitimage = image.split("image");
+if(splitlargeview[1] == "")
+{
+var tablenum = 1;
+var captionnumber = splitimage[1];
+captionnumber -= 1;
+tablenum -= 1;
+changecaption(tablenum,captionnumber,1);
+}
+else
+{
+var tablenum = splitlargeview[1];
+var captionnumber = splitimage[1];
+captionnumber -= 1;
+tablenum -= 1;
+changecaption(tablenum,captionnumber,1);
+}
+}
+}
+}
+// -->
+  </script>
+</head>
+
+
+<body onload="loadinital()">
+
+
+<table border="0" cellpadding="0" cellspacing="0" width="750">
+
+
+  <tbody>
+
+
+    <tr>
+
+
+      <td><!-- Begin NAV -->
+      
+      <table border="0" cellpadding="0" cellspacing="0" height="25" width="725">
+
+
+        <tbody>
+
+
+          <tr>
+
+
+            <td rowspan="1" colspan="1" height="25" width="96"> <a href="biography.html"><img name="nav0" src="nav/nav_1x1.gif" border="0" height="25" width="96"></a></td>
+
+
+            <td rowspan="1" colspan="1" height="25" width="107"> <a href="expeditions.html"><img name="nav1" src="nav/nav_1x2.gif" border="0" height="25" width="107"></a></td>
+
+
+            <td rowspan="1" colspan="1" height="25" width="156"> <a href="controversy.html"><img name="nav2" src="nav/nav_1x3.gif" border="0" height="25" width="156"></a></td>
+
+
+            <td rowspan="1" colspan="1" height="25" width="100"> <a href="oilafter.html"><img name="nav3" src="nav/nav_1x4.gif" border="0" height="25" width="100"></a></td>
+
+
+            <td rowspan="1" colspan="1" height="25" width="116"> <a href="cookstory.html"><img name="nav4" src="nav/nav_1x5.gif" border="0" height="25" width="116"></a></td>
+
+
+            <td rowspan="1" colspan="1" height="25" width="86"> <a href="artifacts.html"><img name="nav5" src="nav/nav_1x6.gif" border="0" height="25" width="86"></a></td>
+
+
+            <td rowspan="1" colspan="1" height="25" width="64"> <a href="news/index.html"><img name="nav6" src="nav/nav_1x7.gif" border="0" height="25" width="64"></a></td>
+
+
+          </tr>
+
+
+        
+        </tbody>
+      
+      </table>
+
+
+<!-- End Nav --> <br>
+
+
+      <img src="exped/1895.gif"><br>
+
+
+      
+      <table align="left" bgcolor="#e6e6e6" border="0" cellpadding="0" cellspacing="2" hspace="5">
+
+
+        <tbody>
+
+
+          <tr>
+
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image1')"><img src="exped/belgica_sm.gif" border="0" height="60" width="60"></a></td>
+
+
+            <td rowspan="5" align="center" bgcolor="#fafafa" width="250"><img name="largeview" src="exped/belgica.gif"><br>
+            <font size="1">&nbsp;</font>
+
+            </td>
+
+
+          </tr>
+
+
+          <tr>
+
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image2')"><img src="exped/antlogo_sm.gif" border="0" height="60" width="60"></a></td>
+
+
+          </tr>
+
+
+          <tr>
+
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image3')"><img src="exped/ona_sm.gif" border="0" height="60" width="60"></a></td>
+
+
+          </tr>
+
+
+          <tr>
+
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image4')"><img src="exped/reef_sm.gif" border="0" height="60" width="60"></a></td>
+
+
+          </tr>
+
+
+          <tr>
+
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image5')"><img src="exped/straits_sm.gif" border="0" height="60" width="60"></a></td>
+
+
+          </tr>
+
+
+        
+        </tbody>
+      
+      </table>
+
+
+Cook advertised his modest house in Brooklyn as the Headquarters of the
+American
+Antarctic Expedition. <a href="javascript:changeImages('largeview', 'image2')"><img src="camera.gif" border="0"></a>&nbsp; But
+when he was unable to secure backing
+for his own forward-looking plans to explore Antarctica, Cook accepted
+the
+position of surgeon on the Belgian Antarctic Expedition, organized by
+Adrien
+de Gerlache, which sailed from Antwerp in August 1897.&nbsp; Cook
+met the
+expedition at Rio and sailed with it to the far southern ports of Chile
+and
+Argentina.&nbsp; There he had the opportunity to compare and
+photograph members
+of three tribes of primitive Indians who inhabited Tierra del
+Fuego.&nbsp; <a href="javascript:changeImages('largeview', 'image3')"><img src="camera.gif" border="0"></a>&nbsp; Off
+Harberton, the <i>Belgica</i> was caught on the rocks as
+the tide ebbed and was nearly lost. <a href="javascript:changeImages('largeview', 'image4')"><img src="camera.gif" border="0"></a>&nbsp;&nbsp;
+But she
+escaped at the last moment and was able to continue her voyage to the
+Antarctic,
+where she entered Hughes Gulf and discovered and explored the islands
+of
+the Gerlache Strait, making 22 landings. <a href="javascript:changeImages('largeview', 'image5')"><img src="camera.gif" border="0"></a> On one of
+these,
+Cook participated in the first camping and sledging trip in
+Antarctica.&nbsp;
+Today a plaque at Buls Bay commemorates this event. <a href="javascript:changeImages('largeview2', 'image6')"><img src="camera.gif" border="0"></a>&nbsp;
+During the stay on Brabant Island, Cook climbed to the summit of one of
+the peaks
+in the Solvay Range, the highest of which is now named Cook
+Summit.&nbsp;
+During these landings, Cook took a series of excellent photographs of
+the
+unknown lands and continued his photographic record of the expedition
+throughout
+its duration.<br>
+
+
+      
+      <table align="right" bgcolor="#e6e6e6" border="0" cellpadding="0" cellspacing="2" hspace="5">
+
+
+        <tbody>
+
+
+          <tr>
+
+
+            <td rowspan="4" align="center" bgcolor="#fafafa" width="250"><img name="largeview2" src="exped/sledgep.gif"><br>
+            <font size="1">&nbsp;</font>
+
+            </td>
+
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview2', 'image6')"><img src="exped/sledgep_sm.gif" border="0" height="60" width="60"></a></td>
+
+
+          </tr>
+
+
+          <tr>
+
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview2', 'image7')"><img src="exped/midwinter_sm.gif" border="0" height="60" width="60"></a></td>
+
+
+          </tr>
+
+
+          <tr>
+
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview2', 'image8')"><img src="exped/belcook_sm.gif" border="0" height="60" width="60"></a></td>
+
+
+          </tr>
+
+
+          <tr>
+
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview2', 'image9')"><img src="exped/fcra_sm.gif" border="0" height="60" width="60"></a></td>
+
+
+          </tr>
+
+
+        
+        </tbody>
+      
+      </table>
+
+
+&nbsp;&nbsp;&nbsp;&nbsp; The <i>Belgica</i>
+intended to land three men to overwinter
+at Cape Adair, one of which was to be Cook, and then sail to
+Australia.&nbsp;
+But instead, she became the first ship to winter in the Antarctic pack
+when
+she was caught in the ice of the Bellinghausen Sea for a year, a month,
+and
+a day. <a href="javascript:changeImages('largeview2', 'image7')"><img src="camera.gif" border="0"></a> During that
+time, Cook rose to the medical
+crisis that developed among the crew, who showed signs of incipient
+scurvy.&nbsp;
+Taking his cue from the antiscorbutic effects of the raw meat diet he
+had
+observed among Greenland&rsquo;s Inuit, he had the crew eat lightly
+cooked seal
+and penguin steaks, from which they obtained the nutrients needed to
+stem
+the progress of the disease.<br>
+
+
+&nbsp;&nbsp;&nbsp; During the polar night of 70 days, he
+observed other physical
+and mental effects, which he correctly attributed to the absence of the
+sun. <a href="javascript:changeImages('largeview2', 'image8')"><img src="camera.gif" border="0"></a> He devised a
+crude form of the light therapy that is now
+used to treat what has come to be known as seasonal affective disorder,
+alleviating
+its debilitation by placing the afflicted crewmembers before an open
+fire.&nbsp;
+During the winter Cook joined with Roald Amundsen, who was the second
+mate,
+to design equipment.&nbsp; Cook&rsquo;s ingenious medical
+treatments, inventiveness,
+and prior polar experience won over the reserved Norwegian&rsquo;s
+respect, and
+he became Cook&rsquo;s friend for life. <a href="javascript:changeImages('largeview2', 'image9')"><img src="camera.gif" border="0"></a><br>
+
+
+      
+      <table align="left" bgcolor="#e6e6e6" border="0" cellpadding="0" cellspacing="2" hspace="5">
+
+
+        <tbody>
+
+
+          <tr>
+
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview3', 'image10')"><img src="exped/cutting_sm.gif" border="0" height="60" width="60"></a></td>
+
+
+            <td rowspan="5" align="center" bgcolor="#fafafa" width="250"><img name="largeview3" src="exped/cutting.gif"><br>
+            <font size="1">&nbsp;</font>
+
+            </td>
+
+
+          </tr>
+
+
+          <tr>
+
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview3', 'image11')"><img src="exped/escape_sm.gif" border="0" height="60" width="60"></a></td>
+
+
+          </tr>
+
+
+          <tr>
+
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview3', 'image12')"><img src="exped/storm_sm.gif" border="0" height="60" width="60"></a></td>
+
+
+          </tr>
+
+
+          <tr>
+
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview3', 'image13')"><img src="exped/tfan_sm.gif" border="0" height="60" width="60"></a></td>
+
+
+          </tr>
+
+
+          <tr>
+
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview3', 'image14')"><img src="exped/erik_sm.gif" border="0" height="60" width="60"></a></td>
+
+
+          </tr>
+
+
+        
+        </tbody>
+      
+      </table>
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;With the return of
+the sun, Cook devised a plan to free the ship from the
+ice flow. <a href="javascript:changeImages('largeview3', 'image10')"><img src="camera.gif" border="0"></a> At first he
+advocated digging
+a series of shallow trenches filled with ashes from the boilers to try
+to
+melt the ice, then turned to sawing an actual passage for the ship
+using
+explosives and ice-saws. <a href="javascript:changeImages('largeview3', 'image11')"><img src="camera.gif" border="0"></a> After a
+monumental effort by
+all hands, the escape passage was finished, only to be closed again by
+ice
+pressure.&nbsp; But it fractured again along a weak line and the
+ship was
+able to escape to a lake of open water in the pack. <a href="javascript:changeImages('largeview3', 'image12')"><img src="camera.gif" border="0"></a>&nbsp;&nbsp;
+Eventually, she worked her way to the open sea and returned to South
+America
+in March 1899.&nbsp;&nbsp; There Cook made additional
+observations among the Onas and persuaded Thomas Bridges, a retired
+English
+missionary, to allow him to publish his dictionary of the Yahgan
+language
+as part of the expedition&rsquo;s results.<br>
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Cook returned to the
+United States in July
+and published an exclusive account of the voyage in the <i>New
+York Herald</i>,
+anticipating the official report by some months and causing some hard
+feelings
+in Belgium.&nbsp; Nevertheless, he, like all of the other officers,
+was awarded the Order of Leopold I by
+the King of the Belgians for his services.&nbsp; He then started to
+write
+a book-length account of his experiences, which was published in 1900
+as <i>Through the First Antarctic Night</i>. <a href="javascript:changeImages('largeview3', 'image13')"><img src="camera.gif" border="0"></a> The book
+showed Cook to
+have a great deal of literary talent.&nbsp; It sold well and has
+continued
+to be a respected account of the Belgian Antarctic
+Expedition.&nbsp; <br>
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; In 1901 Cook
+traveled to Brussels as part
+of the official commission meeting to arrange publication of the
+expedition's
+scientific results.&nbsp; There he became interested in the
+problems of mountain
+climbing through meetings with Sir Martin Conway and Edward
+Whymper.&nbsp;
+When he returned to America, he helped organize the American Alpine
+Club.<br>
+
+
+&nbsp;&nbsp;&nbsp; Herbert Bridgman, Secretary of the Peary
+Arctic Club,
+which sponsored Peary&rsquo;s attempt to reach the North Pole in
+1898, asked Cook
+to accompany the Club&rsquo;s relief expedition aboard its steamer <i>Erik</i>,
+as second
+in command. <a href="javascript:changeImages('largeview3', 'image14')"><img src="camera.gif" border="0"></a> Upon arrival
+in Greenland, Cook found Peary
+suffering from the aftereffects of the loss of seven toes to frostbite
+and
+what Cook considered a poor dietary regime.&nbsp; He advised Peary
+to return
+to America to recover his health before making any further attempts at
+the
+Pole, but Peary refused and remained an additional year in the
+Arctic.&nbsp; <br>
+
+
+&nbsp;&nbsp;&nbsp;&nbsp; Cook did not travel outside of
+the US in 1902, and
+at first he seemed to have given up exploring.&nbsp; He married a
+rich widow,
+Marie F. Hunt, set up a well-equipped office in Brooklyn, and lectured
+widely
+on his Arctic/Antarctic experiences.&nbsp; But his eye was caught
+by an account
+of the expedition of Alfred Brooks, which had reached the foot of what
+many
+believed was North America&rsquo;s highest mountain, Mount McKinley
+in Alaska.</td>
+
+
+    </tr>
+
+
+    <tr>
+
+
+      <td>
+      
+      <table border="0" width="100%">
+
+
+        <tbody>
+
+
+          <tr>
+
+
+            <td align="left"><a href="1893.html">&laquo;-
+1893-1894: Cook strikes out on his own </a></td>
+
+
+            <td align="right"><a href="1903.html">1903-1906
+Mount McKinley -&raquo; </a></td>
+
+
+          </tr>
+
+
+        
+        </tbody>
+      
+      </table>
+
+
+      </td>
+
+
+    </tr>
+
+
+  
+  </tbody>
+</table>
+
+
+</body>
+
+</html>

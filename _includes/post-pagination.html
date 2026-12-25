@@ -1,0 +1,8 @@
+{% comment %}
+  WordPress-style paging like humbug: "&laquo; Previous" goes to OLDER posts, "Next &raquo;" to NEWER ones.
+  A link only appears when there is somewhere to go.
+{% endcomment %}
+<div id="pagenav">
+	{% if paginator.next_page %}<a href="{{ site.baseurl }}{{ paginator.next_page_path }}" ><span class="left">&laquo; Previous</span></a>{% endif %}
+	{% if paginator.previous_page %}<a href="{{ site.baseurl }}{{ paginator.previous_page_path }}" ><span class="right">Next &raquo;</span></a>{% endif %}
+</div>

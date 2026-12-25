@@ -1,0 +1,11 @@
+{% comment %}
+  Older / newer post links on a single post page (humbug's "&laquo; Title" line).
+  In current Jekyll, page.previous is the OLDER post and page.next is the NEWER one.
+  If the arrows come out backwards on your Jekyll version, swap the two assignments below.
+{% endcomment %}
+{% assign older_post = page.previous %}
+{% assign newer_post = page.next %}
+	<ul class="link">
+		{% if older_post %}<li class="left">&laquo; <a href="{{ site.baseurl }}{{ older_post.url }}">{{ older_post.title }}</a></li>{% endif %}
+		{% if newer_post %}<li class="right"><a href="{{ site.baseurl }}{{ newer_post.url }}">{{ newer_post.title }}</a> &raquo;</li>{% endif %}
+	</ul>

@@ -1,0 +1,251 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+
+<head>
+
+  <meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
+  <title>Frederick A. Cook: from Hero to Humbug</title>
+
+
+  <script language="javaScript"><!--
+newimage0 = new Image();
+newimage0.src = "nav/nav_1x1.gif";
+newimage1 = new Image();
+newimage1.src = "nav/nav_1x2.gif";
+newimage2 = new Image();
+newimage2.src = "nav/nav_1x3.gif";
+newimage3 = new Image();
+newimage3.src = "nav/nav_1x4.gif";
+newimage4 = new Image();
+newimage4.src = "nav/nav_1x5.gif";
+newimage5 = new Image();
+newimage5.src = "nav/nav_1x6.gif";
+newimage6 = new Image();
+newimage6.src = "nav/nav_1x7.gif";
+newimage7 = new Image();
+newimage7.src = "cstory/sawinter.gif";
+newimage8 = new Image();
+newimage8.src = "cstory/hunt_sm.gif";
+newimage9 = new Image();
+newimage9.src = "cstory/ridge_sm.gif";
+newimage10 = new Image();
+newimage10.src = "cstory/richard_sm.gif";
+newimage11 = new Image();
+newimage11.src = "cstory/misha_sm.gif";
+// -->
+  </script>
+  <script language="JavaScript"><!--
+var messages = new Array(
+"Spearing musk oxen at Cape Sparbo",
+"Difficulties of polar travel",
+"Richard Weber",
+"Milhail Malakhov"
+);
+var flag = 0;
+var positions = new Array(1);
+var textnodes = new Array(1);
+function getpositions() {
+//table, tr, td, position to store
+myDocumentElements=document.getElementsByTagName("body");
+myBody=myDocumentElements.item(0);
+myTables=myBody.getElementsByTagName("table");
+myTRs=myTables.item(getpositions.arguments[0]).getElementsByTagName("tr");
+myTDs=myTRs.item(getpositions.arguments[1]).getElementsByTagName("td");
+myFonts = myTDs.item(getpositions.arguments[2]).getElementsByTagName("font");
+positions[getpositions.arguments[3]]= myFonts[0];
+}
+function changecaption() {
+//position, message, remove flag
+if(changecaption.arguments[2] == 1)
+{
+positions[changecaption.arguments[0]].removeChild(textnodes[changecaption.arguments[0]]);
+}
+textnodes[changecaption.arguments[0]]=document.createTextNode(messages[changecaption.arguments[1]]);
+positions[changecaption.arguments[0]].appendChild(textnodes[changecaption.arguments[0]]);
+}
+function loadinital()
+{
+getpositions(2,0,1,0);
+changecaption(0,0,0);
+}
+if (document.images) {
+image1 = new Image();
+image1.src = "cstory/hunt.gif";
+image2 = new Image();
+image2.src = "cstory/ridge.gif";
+image3 = new Image();
+image3.src = "cstory/richard.jpg";
+image4 = new Image();
+image4.src = "cstory/misha.jpg";
+}
+function changeImages() {
+if (document.images) {
+for (var i=0; i<changeImages.arguments.length; i+=2) {
+document[changeImages.arguments[i]].src = eval(changeImages.arguments[i+1] + ".src");
+var largeview = changeImages.arguments[i];
+var image = changeImages.arguments[i + 1];
+var splitlargeview = largeview.split("largeview");
+var splitimage = image.split("image");
+if(splitlargeview[1] == "")
+{
+var tablenum = 1;
+var captionnumber = splitimage[1];
+captionnumber -= 1;
+tablenum -= 1;
+changecaption(tablenum,captionnumber,1);
+}
+else
+{
+var tablenum = splitlargeview[1];
+var captionnumber = splitimage[1];
+captionnumber -= 1;
+tablenum -= 1;
+changecaption(tablenum,captionnumber,1);
+}
+}
+}
+}
+// -->
+  </script>
+</head>
+
+
+<body onload="loadinital()">
+
+<table border="0" cellpadding="0" cellspacing="0" width="750">
+
+  <tbody>
+
+    <tr>
+
+      <td><!-- Begin NAV -->
+      <table border="0" cellpadding="0" cellspacing="0" height="25" width="725">
+
+        <tbody>
+
+          <tr>
+
+            <td rowspan="1" colspan="1" height="25" width="96"> <a href="biography.html"><img name="nav0" src="nav/nav_1x1.gif" border="0" height="25" width="96"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="107"> <a href="expeditions.html"><img name="nav1" src="nav/nav_1x2.gif" border="0" height="25" width="107"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="156"> <a href="controversy.html"><img name="nav2" src="nav/nav_1x3.gif" border="0" height="25" width="156"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="100"> <a href="cookstory.html"><img name="nav3" src="nav/nav_1x4.gif" border="0" height="25" width="100"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="116"> <a href="cookstory.html"><img name="nav4" src="nav/nav_1x5.gif" border="0" height="25" width="116"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="86"> <a href="artifacts.html"><img name="nav5" src="nav/nav_1x6.gif" border="0" height="25" width="86"></a></td>
+
+            <td rowspan="1" colspan="1" height="25" width="64"> <a href="news/index.html"><img name="nav6" src="nav/nav_1x7.gif" border="0" height="25" width="64"></a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+<!-- End Nav -->
+      <br>
+
+      <img src="cstory/sawinter.gif"><br>
+
+      <table align="left" bgcolor="#e6e6e6" border="0" cellpadding="0" cellspacing="2" hspace="5">
+
+        <tbody>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image1')"><img src="cstory/hunt_sm.gif" border="0" height="60" width="60"></a></td>
+
+            <td rowspan="4" align="center" bgcolor="#fafafa" width="250"><img name="largeview" src="cstory/hunt.gif"><br>
+
+            <font size="1">&nbsp;</font></td>
+
+          </tr>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image2')"><img src="cstory/ridge_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image3')"><img src="cstory/richard_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+          <tr>
+
+            <td bgcolor="#fafafa"><a href="javascript:changeImages('largeview', 'image4')"><img src="cstory/misha_sm.gif" border="0" height="60" width="60"></a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+Cook devotes a considerable part of <i>My Attainment of the Pole</i>
+and most of <i>Return from the Pole</i> to describing that
+winter he spent with his two Inuit companions at Cape Sparbo. Cook
+claimed that he was without civilized food or ammunition to obtain game
+and survived only by reviving the techniques of the Stone Age hunter.
+Many who have vehemently denied he reached the North Pole have been
+willing to acknowledge his winter on Devon Island as one of the
+greatest of all Arctic survival stories. But even this enthralling
+story collapses upon analysis of Cook&rsquo;s original diaries now
+at the Library of Congress.<br>
+
+&nbsp;&nbsp;&nbsp; According to them, Cook arrived at
+Sparbo with considerable food and ammunition, wintered in a snug
+standard Inuit stone igloo in a far milder climate than northern
+Greenland and was surrounded by ample game which he slaughtered at
+will. Other important details of Cook&rsquo;s narrative also suffer
+on close analysis, though less so than Peary&rsquo;s. One of the
+chief jibes against Peary concerns the incredible speeds he claimed
+during the unwitnessed part of his polar journey. <a href="javascript:changeImages('largeview', 'image2')"><img src="camera.gif" border="0"></a>
+Cook&rsquo;s, by comparison, look conservative, yet
+Cook&rsquo;s progress to the Pole, at an average of more than 15
+miles a day is far faster than he, himself, estimated was possible
+before he attempted it. No dog-sledge journey to the Pole, before or
+since, even ones that were resupplied en route, and so did not need to
+haul all its supplies from land to the Pole and back again, has ever
+approached anything like it. In fact, until 1995, no surface expedition
+(until that of Weber and Malakov) <a href="javascript:changeImages('largeview', 'image3')"><img src="camera.gif" border="0"></a>&nbsp;&nbsp;<a href="javascript:changeImages('largeview', 'image4')"><img src="camera.gif" border="0"></a> of any kind
+reached the North Pole and returned to any point of land unresupplied
+in any amount of time. Their accomplishment of this incredible physical
+feat has never been given adequate recognition.
+      </td>
+
+    </tr>
+
+    <tr>
+
+      <td>
+      <table border="0" width="100%">
+
+        <tbody>
+
+          <tr>
+
+            <td align="left"><a href="wdrift.html">&laquo;-
+The westerly drift</a></td>
+
+            <td align="right"><a href="photographs.html">Cook's
+Photographs -&raquo;
+            </a></td>
+
+          </tr>
+
+        </tbody>
+      </table>
+
+      </td>
+
+    </tr>
+
+  </tbody>
+</table>
+
+</body>
+
+</html>
