@@ -4,9 +4,9 @@ category: General
 ---
 
 
-![Turnavik](<http://babryce.com/cooktest/assets/Turnavik_8p6-.jpg> "Turnavik")
+![Turnavik](<http://robmbryce.github.io/humbug/assets/Turnavik_8p6-.jpg> "Turnavik")
 
-![Labrador 1](<http://babryce.com/cooktest/assets/Labrador-1-653x1024_8p6-.jpg> "Labrador 1")![Labrador 2](<http://babryce.com/cooktest/assets/Labrador-21-754x1024_8p6-.jpg> "Labrador 2")
+![Labrador 1](<http://robmbryce.github.io/humbug/assets/Labrador-1-653x1024_8p6-.jpg> "Labrador 1")![Labrador 2](<http://robmbryce.github.io/humbug/assets/Labrador-21-754x1024_8p6-.jpg> "Labrador 2")
 
 on board the Roosevelt,  
 off Turnavik, Labrador  

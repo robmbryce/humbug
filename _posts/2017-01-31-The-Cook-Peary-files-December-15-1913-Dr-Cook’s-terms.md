@@ -14,4 +14,4 @@ By 1913, a cheaper, “Press Edition” of *My Attainment of the Pole* had been 
 
 His manager, G. W. Baker,  set out his terms:
 
-![Baker letter](<http://babryce.com/cooktest/assets/Baker-letter-787x1024_lewA.jpg> "Baker letter")**Baker’s letter is among the Peary Family Collection at the National Archives II in College Park, Md.**
+![Baker letter](<http://robmbryce.github.io/humbug/assets/Baker-letter-787x1024_lewA.jpg> "Baker letter")**Baker’s letter is among the Peary Family Collection at the National Archives II in College Park, Md.**

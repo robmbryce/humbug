@@ -4,7 +4,7 @@ category: General
 ---
 
 
-![Mac letter Nov 25 1909](<http://babryce.com/cooktest/assets/Mac-letter-Nov-25-1909-242x300_3nNc.jpg> "Mac letter Nov 25 1909")
+![Mac letter Nov 25 1909](<http://robmbryce.github.io/humbug/assets/Mac-letter-Nov-25-1909-242x300_3nNc.jpg> "Mac letter Nov 25 1909")
 
 *This is the second in a series examining significant unpublished documents associated with the Polar Controversy.*
 

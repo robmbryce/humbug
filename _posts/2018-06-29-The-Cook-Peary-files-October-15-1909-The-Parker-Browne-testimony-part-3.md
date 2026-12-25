@@ -14,25 +14,25 @@ But in all these respects, as Parker’s before him, Browne’s testimony failed
 As to the Barrill affidavit, which Browne states he believes “absolutely,” it seems clear that neither he nor Parker at the time of their testimony, and for a significant time after, did not understand the route described by Barrill in that sworn statement. As late as early 1910 they published a map that mislocates the “Fake Peak” entirely, placing it on the west side of Ruth Glacier (see the map published at page 494 of Cook and Peary). It seems that they only completely understood the route described by Barrill when they went over the same ground later that year for themselves. Even then, there was an element of chance in their finding the location of the place Cook took his famous “summit” picture. Indeed, Claude Rusk, who was on the same ground as Browne, was unable to find it at all, and misidentified the peak he thought it was taken from, even though he had access to both Barrill’s affidavit and diary and Cook’s published photos, just as Browne did.  
 Some additional elements of Browne’s testimony are noted below.
 
-![Explorers Club 9](<http://babryce.com/cooktest/assets/Explorers-Club-95-666x1024_lewA.jpg> "Explorers Club 9")
+![Explorers Club 9](<http://robmbryce.github.io/humbug/assets/Explorers-Club-95-666x1024_lewA.jpg> "Explorers Club 9")
 
-![Explorers Club 10](<http://babryce.com/cooktest/assets/Explorers-Club-101-699x1024_lewA.jpg> "Explorers Club 10")![Explorers Club 10](<http://babryce.com/cooktest/assets/Explorers-Club-10-699x1024_lewA.jpg> "Explorers Club 10")![Explorers Club 12](<http://babryce.com/cooktest/assets/Explorers-Club-12-736x1024_lewA.jpg> "Explorers Club 12")
+![Explorers Club 10](<http://robmbryce.github.io/humbug/assets/Explorers-Club-101-699x1024_lewA.jpg> "Explorers Club 10")![Explorers Club 10](<http://robmbryce.github.io/humbug/assets/Explorers-Club-10-699x1024_lewA.jpg> "Explorers Club 10")![Explorers Club 12](<http://robmbryce.github.io/humbug/assets/Explorers-Club-12-736x1024_lewA.jpg> "Explorers Club 12")
 
 As to Cook’s observation of possible routes up McKinley, ironically, he had a very good view of the mountain from the top of the Fake Peak, and this, combined with his observations made three years previously through binoculars from the snout of Muldrow Glacier, probably served as the basis for the route he subsequently claimed. Unfortunately he seems to have failed to realize that the ridge he observed from each of these locations was not the same ridge, as he thought, but two different parallel ridges with a gulf between them, leading to many of the baffling statements he later published about his route up the “Northeast Ridge.” Here is the view he had of McKinley from Fake Peak from a larger photo now held by the Ohio State University Archives, and first published in DIO in 1997.
 
-![McKinley from Fake Peak](<http://babryce.com/cooktest/assets/McKinley-from-Fake-Peak2-1024x414_lewA.jpg> "McKinley from Fake Peak")
+![McKinley from Fake Peak](<http://robmbryce.github.io/humbug/assets/McKinley-from-Fake-Peak2-1024x414_lewA.jpg> "McKinley from Fake Peak")
 
 Browne’s criticism of Cook’s ability to describe terrain through which he had passed accurately is not justified. Cook’s descriptions in To the Top of the Continent are often uncannily accurate considering he is nearly universally believed to never have gotten past the Gateway to the Ruth amphitheater.
 
 Browne’s statement regarding the route taken by Cook and Barrill from the fork at the Ruth Glacier’s amphitheater is interesting. Many have maintained that Cook never went beyond the campsite Barrill described them making at that location. However, Browne claims that Barrill told him after his return with Cook that they circled to the East, but that Cook said they went right over the summit of the ridge before them, that is, the East Ridge. Later Browne claimed that Barrill intimated to him that they had made no further effort to actually climb the mountain when he met with Browne on this occasion. Browne’s account of Barrill’s statement here seems to support that he and Cook went beyond the “Gateway” to the Ruth Amphitheater, which is also suggested by drawings in Barrill’s own diary.
 
-![Explorers Club 13](<http://babryce.com/cooktest/assets/Explorers-Club-13-832x1024_lewA.jpg> "Explorers Club 13")
+![Explorers Club 13](<http://robmbryce.github.io/humbug/assets/Explorers-Club-13-832x1024_lewA.jpg> "Explorers Club 13")
 
-![Explorers Club 14](<http://babryce.com/cooktest/assets/Explorers-Club-14-657x1024_lewA.jpg> "Explorers Club 14")
+![Explorers Club 14](<http://robmbryce.github.io/humbug/assets/Explorers-Club-14-657x1024_lewA.jpg> "Explorers Club 14")
 
 There is considerable evidence by eyewitnesses, one a business partner of Barrill’s, that Barrill stated to a number of people that he actually made the climb with Cook and displayed his diary, which corroborates Cook’s account, as evidence that he did. The statements mentioned here are no more than third party hearsay.
 
-![Explorers Club 15](<http://babryce.com/cooktest/assets/Explorers-Club-15-841x1024_lewA.jpg> "Explorers Club 15")![Explorers Club 16](<http://babryce.com/cooktest/assets/Explorers-Club-16-740x1023_lewA.jpg> "Explorers Club 16")
+![Explorers Club 15](<http://robmbryce.github.io/humbug/assets/Explorers-Club-15-841x1024_lewA.jpg> "Explorers Club 15")![Explorers Club 16](<http://robmbryce.github.io/humbug/assets/Explorers-Club-16-740x1023_lewA.jpg> "Explorers Club 16")
 
 The height of Mt. McKinley as determined by Russell Porter’s triangulations was almost identical the the height Cook published in his book. They were only off by a few feet of the actual height.
 

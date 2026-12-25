@@ -4,7 +4,7 @@ category: General
 ---
 
 
-![dunkle-and-loose](<http://babryce.com/cooktest/assets/dunkle-and-loose_4AlG.jpg> "dunkle-and-loose")
+![dunkle-and-loose](<http://robmbryce.github.io/humbug/assets/dunkle-and-loose_4AlG.jpg> "dunkle-and-loose")
 
 ***The paper that does things***
 

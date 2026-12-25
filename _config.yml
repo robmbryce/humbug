@@ -38,7 +38,7 @@ blog_tagline: "News" # Line shown under the banner title
 # logo: "/assets/tinyProfile.gif" # Site logo
 favicon: "/assets/tinyProfile.gif" # Uncomment to add custom favicon, or leave as is to use site logo
 description: "Stuff"
-url: "http://babryce.com/cooktest" # Site url
-baseurl: "http://babryce.com/cooktest"
-navurl: "http://babryce.com/cooktest/nav"
+url: "http://robmbryce.github.io/humbug" # Site url
+baseurl: "http://robmbryce.github.io/humbug"
+navurl: "http://robmbryce.github.io/humbug/nav"
 lang: en-GB
